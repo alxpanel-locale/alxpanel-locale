@@ -79,6 +79,13 @@
         ],
         "plural": false
     },
+    "0: up to a second of transactions can be lost on any MariaDB crash.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "1 day": {
         "panels": [
             "admin",
@@ -106,7 +113,21 @@
         ],
         "plural": false
     },
+    "1: nothing is lost on a crash.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "1–256. Larger files are scanned in part (their start and end).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "2: up to a second of transactions can be lost on an operating system crash or power loss.": {
         "panels": [
             "admin",
             "customer"
@@ -1085,6 +1106,13 @@
         ],
         "plural": false
     },
+    "A backup can leave out at most :max folders.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A backup or another database job of this account is running. Try again when it has finished.": {
         "panels": [
             "admin",
@@ -1166,6 +1194,12 @@
         ],
         "plural": false
     },
+    "A folder look-up running now is dropped. A backup window waiting for it offers the plain folder field instead.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "A jail fail2ban ships in :file.": {
         "panels": [
             "admin",
@@ -1181,6 +1215,13 @@
         "plural": false
     },
     "A lock change is in progress. Try again shortly.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A number of bytes, or with :k, :m or :g, for example :example.": {
         "panels": [
             "admin",
             "customer"
@@ -1323,6 +1364,13 @@
     "A task running now is interrupted. Queued tasks start when the worker is back.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "A value could not be written. Check the fields and try again.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -1533,6 +1581,12 @@
     "Add an SSH key before turning password login off.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Add another folder": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -1983,6 +2037,20 @@
         ],
         "plural": false
     },
+    "Analysis": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Another MariaDB save, restart or analysis is still running. Try again when it has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Another change to this account's sites is still being applied.": {
         "panels": [
             "admin",
@@ -2395,6 +2463,12 @@
         ],
         "plural": false
     },
+    "Back up everything": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Back up now": {
         "panels": [
             "customer"
@@ -2493,6 +2567,13 @@
     },
     "Backups go to this server by default. Add an SFTP server or S3-compatible storage to keep copies elsewhere.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Backups made by a WordPress plugin. They can be large, and the site does not need them to run.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -2984,6 +3065,13 @@
         ],
         "plural": false
     },
+    "Choose 0, 1 or 2.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Choose English or an installed language.": {
         "panels": [
             "admin",
@@ -3080,6 +3168,13 @@
         "plural": false
     },
     "Choose either the systemd journal or log file paths.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose on or off.": {
         "panels": [
             "admin",
             "customer"
@@ -3289,6 +3384,13 @@
         ],
         "plural": false
     },
+    "Collecting data for MySQLTuner: :hours of 24 hours. Values to fill in are possible from :time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Command": {
         "panels": [
             "admin",
@@ -3299,6 +3401,12 @@
     "Commands for a root shell on this server (SSH).": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Common folders": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -3418,7 +3526,8 @@
     },
     "Connections": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -3533,6 +3642,13 @@
         "plural": false
     },
     "Could not read fail2ban status.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Could not read the MariaDB status.": {
         "panels": [
             "admin",
             "customer"
@@ -4364,6 +4480,13 @@
         ],
         "plural": false
     },
+    "Diagnosis": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Diagnostics": {
         "panels": [
             "admin",
@@ -4548,6 +4671,27 @@
         ],
         "plural": false
     },
+    "Downloaded packages. No list of exact versions was found next to this folder, so a new download may differ.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Downloaded packages. The exact versions are listed next to this folder, so they can be downloaded again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Durability against speed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Each allowed address must be an IPv4 or IPv6 address or CIDR range.": {
         "panels": [
             "admin",
@@ -4629,6 +4773,13 @@
         ],
         "plural": false
     },
+    "Edit the text that failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Email address": {
         "panels": [
             "admin"
@@ -4643,6 +4794,13 @@
         "plural": false
     },
     "Email or username": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Empties the settings file of this page. Values MariaDB can change live go back at once; the others take effect at the next restart.": {
         "panels": [
             "admin",
             "customer"
@@ -5345,6 +5503,13 @@
         ],
         "plural": false
     },
+    "Every site loses its database connections for a few seconds, and the 24-hour data collection for MySQLTuner starts again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Every site on this server is unreachable for a few seconds. The configuration is tested first; a broken one is not restarted.": {
         "panels": [
             "admin"
@@ -5370,8 +5535,9 @@
         ],
         "plural": false
     },
-    "Exclude folders": {
+    "Everything in the site is backed up.": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -5658,6 +5824,13 @@
         ],
         "plural": false
     },
+    "Fill in :value": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Fill in for my own sites": {
         "panels": [
             "admin"
@@ -5811,6 +5984,19 @@
         ],
         "plural": false
     },
+    "Folders found in the site": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Folders to leave out": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Follow": {
         "panels": [
             "admin",
@@ -5853,6 +6039,13 @@
     "From": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "From MySQLTuner: :phrase": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -6710,6 +6903,13 @@
         ],
         "plural": false
     },
+    "Last restart failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Last run": {
         "panels": [
             "admin",
@@ -6786,6 +6986,34 @@
     "Leave empty to use the detected address :address.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Leaving out :size": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Leaving out :size of :total": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Leaving out at least :size": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Leaving out at least :size of :total": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -6930,6 +7158,13 @@
         ],
         "plural": false
     },
+    "Log files. The site does not need them to run.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Log in as :user": {
         "panels": [
             "admin"
@@ -7043,6 +7278,19 @@
     "Long-running processes per account (Node SSR, queue workers). 0 switches the feature off. Lowering it never stops a running process.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Looking for folders that can be left out…": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Lookup worker": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -7175,9 +7423,30 @@
         ],
         "plural": true
     },
+    "Many small databases": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "MariaDB databases and their users.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "MariaDB is stopped. Restart starts it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "MariaDB is stopped: values saved now take effect when it starts.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -7268,7 +7537,8 @@
     },
     "Memory": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -7463,6 +7733,34 @@
         "plural": false
     },
     "Must not contain a line break or \"%\".": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "MySQLTuner is running. It can take up to 10 minutes.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "MySQLTuner reads how MariaDB has been used since it started and recommends values. Its report is shown as written, in English.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "MySQLTuner suggests lowering this: :phrase": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "MySQLTuner suggests raising this: :phrase": {
         "panels": [
             "admin",
             "customer"
@@ -7809,6 +8107,13 @@
         ],
         "plural": false
     },
+    "No analysis has run yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No background processes yet": {
         "panels": [
             "admin",
@@ -8100,6 +8405,13 @@
         "plural": false
     },
     "No settings in this group are available for this zone.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No settings. One per line, for example:": {
         "panels": [
             "admin",
             "customer"
@@ -8410,6 +8722,12 @@
         ],
         "plural": false
     },
+    "Nothing to leave out was found. Everything in the site is backed up.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Nothing yet. Changes you make to sites, databases and settings appear here.": {
         "panels": [
             "customer"
@@ -8688,6 +9006,13 @@
         ],
         "plural": false
     },
+    "Only the settings made on this page, one :line per line; everything else keeps the server default. Empty = nothing is set.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Open": {
         "panels": [
             "admin",
@@ -8820,6 +9145,13 @@
         "plural": false
     },
     "Other accounts' process ports on this server (:ports)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Other folders to leave out": {
         "panels": [
             "admin",
             "customer"
@@ -9162,6 +9494,7 @@
     },
     "Paths inside the site folder, not backed up.": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -9469,6 +9802,13 @@
         ],
         "plural": false
     },
+    "Put back my text": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Put your own in :local: updates never touch that file.": {
         "panels": [
             "admin",
@@ -9536,6 +9876,13 @@
         "plural": false
     },
     "Read the agent's log": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Read why MariaDB did not start": {
         "panels": [
             "admin",
             "customer"
@@ -9613,6 +9960,13 @@
     "Recommended": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Recommended values. A button fills the field on the Basic tab; nothing is saved until you press Save.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -9833,6 +10187,13 @@
         ],
         "plural": false
     },
+    "Report of :time, taken at :uptime of MariaDB uptime.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Request": {
         "panels": [
             "admin"
@@ -9958,7 +10319,21 @@
         ],
         "plural": false
     },
+    "Restart MariaDB?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Restart needed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Restart now": {
         "panels": [
             "admin",
             "customer"
@@ -10014,6 +10389,18 @@
         "plural": false
     },
     "Restart the panel agent?": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Restart the panel lookup worker": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Restart the panel lookup worker?": {
         "panels": [
             "admin"
         ],
@@ -10076,6 +10463,13 @@
         "plural": true
     },
     "Restarting": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Restarting MariaDB…": {
         "panels": [
             "admin",
             "customer"
@@ -10155,6 +10549,13 @@
         ],
         "plural": false
     },
+    "Restore the default MariaDB settings?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Restore the default SSH settings?": {
         "panels": [
             "admin",
@@ -10183,6 +10584,13 @@
         "plural": false
     },
     "Restoring default…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Restoring the default MariaDB settings…": {
         "panels": [
             "admin",
             "customer"
@@ -10405,6 +10813,13 @@
         "plural": true
     },
     "Rules on this server that the panel does not read may already allow you; if so, cancel and start the firewall on the server instead.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Run analysis": {
         "panels": [
             "admin",
             "customer"
@@ -10653,6 +11068,13 @@
         ],
         "plural": false
     },
+    "Save, takes effect at the next restart": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Saved": {
         "panels": [
             "admin",
@@ -10667,6 +11089,13 @@
         ],
         "plural": false
     },
+    "Saved, waiting for a restart: :variables. No start has tried these values yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Saved. Changes apply within 5 minutes.": {
         "panels": [
             "admin",
@@ -10675,6 +11104,13 @@
         "plural": false
     },
     "Saving the :jail jail…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Saving the MariaDB settings…": {
         "panels": [
             "admin",
             "customer"
@@ -10905,6 +11341,13 @@
         "plural": false
     },
     "Security level": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "See the MariaDB settings made on the MariaDB page": {
         "panels": [
             "admin",
             "customer"
@@ -11179,6 +11622,20 @@
         ],
         "plural": false
     },
+    "Show :count more that stays in the backup (:size)|Show :count more that stay in the backup (:size)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    "Show :count more that stays in the backup|Show :count more that stay in the backup": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     "Show again": {
         "panels": [
             "customer"
@@ -11439,6 +11896,13 @@
         ],
         "plural": false
     },
+    "Some values need a restart": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Source": {
         "panels": [
             "admin",
@@ -11687,6 +12151,55 @@
         ],
         "plural": false
     },
+    "Suggest values": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suggested for a memory limit of :memory MB and PHP workers measured at :worker MB on average. PHP versions in use: :versions. Press Save to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suggested for a memory limit of :memory MB and an assumed :worker MB per PHP worker, as no running worker could be measured. PHP versions in use: :versions. Press Save to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suggested for this server's :memory MB of memory, shared by the accounts without a memory limit (accounts sharing it: :accounts), and PHP workers measured at :worker MB on average. PHP versions in use: :versions. Press Save to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suggested for this server's :memory MB of memory, shared by the accounts without a memory limit (accounts sharing it: :accounts), and an assumed :worker MB per PHP worker, as no running worker could be measured. PHP versions in use: :versions. Press Save to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suggested for this server's memory, shared with other accounts, and PHP workers measured at :worker MB on average. PHP versions in use: :versions. Press Save to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suggested for this server's memory, shared with other accounts, and an assumed :worker MB per PHP worker, as no running worker could be measured. PHP versions in use: :versions. Press Save to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Suggested: the 3 most recent, plus the newest of each of the last 2 weeks and 2 months. That is about one a week old and one a month old.": {
         "panels": [
             "customer"
@@ -11919,6 +12432,13 @@
         ],
         "plural": false
     },
+    "Temporary files. The site makes them again when it needs them.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Test": {
         "panels": [
             "admin",
@@ -12101,6 +12621,20 @@
         ],
         "plural": false
     },
+    "The MariaDB page (Server menu) writes its Basic and Expert settings to this file; change them there, not here. Its MySQLTuner analysis offers values to fill in only after 24 hours of MariaDB uptime, and its Restart interrupts every site's database connections for a few seconds.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The MariaDB settings must be at most :size.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The Valkey instance does not exist.": {
         "panels": [
             "admin",
@@ -12223,6 +12757,13 @@
         ],
         "plural": false
     },
+    "The analysis failed: :error": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The background process limit for this plan has been reached.": {
         "panels": [
             "admin",
@@ -12264,6 +12805,20 @@
         "plural": false
     },
     "The bucket name is 3 to 63 lowercase letters, digits, dots or dashes.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The buffer pool must be at least :min.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The buffer pool must be smaller than the server memory (:ram).": {
         "panels": [
             "admin",
             "customer"
@@ -12627,6 +13182,20 @@
         ],
         "plural": false
     },
+    "The folder :input is longer than :max characters.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The folder :input is not a path inside the site folder.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The folder has too many segments.": {
         "panels": [
             "admin",
@@ -12715,6 +13284,13 @@
             "customer"
         ],
         "plural": false
+    },
+    "The last :count line of MariaDB's journal.|The last :count lines of MariaDB's journal.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
     },
     "The last :count line of the privileged agent's journal.|The last :count lines of the privileged agent's journal.": {
         "panels": [
@@ -12955,6 +13531,24 @@
         ],
         "plural": false
     },
+    "The panel lookup worker restarted.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel lookup worker restarts in a moment.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel lookup worker was not restarted": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The panel task worker restarted.": {
         "panels": [
             "admin"
@@ -13139,6 +13733,13 @@
         ],
         "plural": false
     },
+    "The report was longer than the panel keeps: its end is cut off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The request timeout must be a whole number of seconds.": {
         "panels": [
             "admin",
@@ -13287,6 +13888,27 @@
         ],
         "plural": false
     },
+    "The server could not measure the PHP workers. Try again later.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server could not measure the PHP workers: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server could not measure the PHP workers: the agent sent an unexpected answer.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The server could not produce the PHP information. Try again later.": {
         "panels": [
             "admin",
@@ -13334,6 +13956,41 @@
         ],
         "plural": false
     },
+    "The settings file changed on the server since this page opened. Nothing was saved: the editor now shows the file on the server, and your text can be put back.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The settings file was changed by hand in a form this page cannot read. Saving from this page replaces it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The settings file was changed by hand since this page opened. Nothing was saved: check its text in the Expert tab.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The settings file was changed by hand: save it from the Expert tab, or restore the default, before using this form.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The settings were saved or MariaDB restarted after this report: run the analysis again for values to fill in.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The side (recommended)": {
         "panels": [
             "customer"
@@ -13348,6 +14005,12 @@
         "plural": false
     },
     "The site answers only on the selected addresses. Point its DNS records at them.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The site could not be looked through.": {
         "panels": [
             "customer"
         ],
@@ -13423,6 +14086,13 @@
         ],
         "plural": false
     },
+    "The site needs this folder to run. After a restore you would have to install it again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site no longer exists, so the backup is restored to the side, into :folder. To restore in place, create the site again with the same name: it takes over these backups.": {
         "panels": [
             "customer"
@@ -13479,6 +14149,13 @@
         "plural": false
     },
     "The site's settings are still being applied.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The slow query log appears under Logs.": {
         "panels": [
             "admin",
             "customer"
@@ -13659,6 +14336,13 @@
         ],
         "plural": false
     },
+    "These values take effect only when MariaDB restarts: :variables. A restart interrupts every site's database connections for a few seconds and starts a new 24-hour data collection for MySQLTuner.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Things created on the server since then may show up as drifts or need to be re-created.": {
         "panels": [
             "admin"
@@ -13720,6 +14404,13 @@
         "plural": false
     },
     "This address is on the ignore list.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This backup cannot be restored in place because, together with the folders it left out, there are more than :max folders to keep, but you can still restore it to the side.": {
         "panels": [
             "admin",
             "customer"
@@ -13873,6 +14564,13 @@
         "plural": false
     },
     "This is a private key. Paste the public key (the :file file).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This is more than :share % of the server memory, which PHP and the web servers share.": {
         "panels": [
             "admin",
             "customer"
@@ -14188,6 +14886,13 @@
         ],
         "plural": false
     },
+    "Timeouts, packet sizes and temporary table sizes reach new connections only.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Times are in the server's time zone, :zone.": {
         "panels": [
             "admin",
@@ -14253,6 +14958,13 @@
             "admin"
         ],
         "plural": false
+    },
+    "Too early: MariaDB had been collecting data for :count hour; recommendations need 24 hours. No values are offered from this report.|Too early: MariaDB had been collecting data for :count hours; recommendations need 24 hours. No values are offered from this report.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
     },
     "Too many certificate requests, try again in a minute.": {
         "panels": [
@@ -14576,6 +15288,13 @@
         ],
         "plural": false
     },
+    "Up for :duration.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Up since :time": {
         "panels": [
             "admin"
@@ -14761,6 +15480,13 @@
         ],
         "plural": false
     },
+    "Use a number of seconds from :min to :max.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Use a positive number of seconds or a number with m, h, d or w (e.g. 10m), or -1 for permanent.": {
         "panels": [
             "admin",
@@ -14769,6 +15495,20 @@
         "plural": false
     },
     "Use a positive number of seconds or a number with m, h, d or w (e.g. 10m).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Use a size from :min to :max.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Use a whole number from :min to :max.": {
         "panels": [
             "admin",
             "customer"
@@ -14892,6 +15632,20 @@
         "plural": false
     },
     "Value": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Values cannot be offered while the MariaDB status cannot be read.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Values cannot be suggested for this account: :reason.": {
         "panels": [
             "admin",
             "customer"
@@ -15041,6 +15795,13 @@
         ],
         "plural": false
     },
+    "What to leave out": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Whether services or the server need a restart could not be determined.": {
         "panels": [
             "admin"
@@ -15079,6 +15840,13 @@
         "plural": false
     },
     "WordPress (Redis Object Cache plugin), in :file:": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "WordPress cache. The site fills it again by itself.": {
         "panels": [
             "admin",
             "customer"
@@ -15295,6 +16063,13 @@
     },
     "Your shell starts in :path, the same folder as FTP and SFTP.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your text was not saved: the file on the server changed since this page opened.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -15950,6 +16725,13 @@
         ],
         "plural": false
     },
+    "restarting…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "result cap reached (findings or size)": {
         "panels": [
             "admin",
@@ -15958,6 +16740,13 @@
         "plural": false
     },
     "root cron": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "running…": {
         "panels": [
             "admin",
             "customer"

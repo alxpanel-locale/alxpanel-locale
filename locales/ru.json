@@ -806,7 +806,6 @@
   "Every site's and the file manager's logs, and the journal holding customers' cron and process output.": "Журналы всех сайтов и файлового менеджера, а также журнал с выводом заданий cron и процессов клиентов.",
   "Every week": "Каждую неделю",
   "Everything done in the panel since then — accounts, sites, databases, passwords, settings — goes back to that moment.": "Все, что сделано в панели с того момента, — аккаунты, сайты, базы данных, пароли, настройки — вернется к тому состоянию.",
-  "Exclude folders": "Исключить папки",
   "Excludes": "Исключения",
   "Expert": "Для экспертов",
   "Expired :time": "Истек :time",
