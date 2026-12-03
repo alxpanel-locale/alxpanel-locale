@@ -127,6 +127,13 @@
         ],
         "plural": false
     },
+    "256–8192. Mostly file cache that the scan fills; raise it when a scan stops for lack of memory.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "2: up to a second of transactions can be lost on an operating system crash or power loss.": {
         "panels": [
             "admin",
@@ -171,6 +178,13 @@
     ":account: Cloudflare credentials": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    ":account: malware found": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -248,6 +262,13 @@
         ],
         "plural": false
     },
+    ":alert (:transport)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":apex or :sub or full name in :zone": {
         "panels": [
             "admin",
@@ -310,6 +331,13 @@
         "plural": true
     },
     ":count address banned|:count addresses banned": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count alert|:count alerts": {
         "panels": [
             "admin",
             "customer"
@@ -539,6 +567,13 @@
         ],
         "plural": true
     },
+    ":count new finding|:count new findings": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     ":count of :limit process used. Delete a process to add another.|:count of :limit processes used. Delete a process to add another.": {
         "panels": [
             "admin",
@@ -709,6 +744,18 @@
             "customer"
         ],
         "plural": true
+    },
+    ":date, not renewed": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    ":date, renews automatically": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
     },
     ":dependent needs :module": {
         "panels": [
@@ -1388,6 +1435,13 @@
         ],
         "plural": false
     },
+    "A whole number of MiB from 256 to 8192.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "API access": {
         "panels": [
             "admin"
@@ -1486,7 +1540,21 @@
         ],
         "plural": false
     },
+    "Account at its limits": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Account logs": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Account out of memory": {
         "panels": [
             "admin",
             "customer"
@@ -1495,7 +1563,8 @@
     },
     "Accounts": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -1579,6 +1648,20 @@
         "plural": false
     },
     "Add an SSH key before turning password login off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Add an email address on the Account tab to receive email.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Add an email address to your profile first.": {
         "panels": [
             "admin",
             "customer"
@@ -1745,6 +1828,13 @@
         ],
         "plural": false
     },
+    "Admin sign-in from a new address": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Afterwards restart what is listed under Still running old code, and reboot when a reboot is needed.": {
         "panels": [
             "admin"
@@ -1755,6 +1845,18 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Alert": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Alert messages wait until the worker is back, then they are sent.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -1954,6 +2056,12 @@
         ],
         "plural": false
     },
+    "An SMTP server (recommended)": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "An absolute path on the server; created if missing.": {
         "panels": [
             "admin",
@@ -1999,6 +2107,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "An update waits while a customer backup runs. A new backup schedule suggests a start hour between :from and :to.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -2169,6 +2283,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Asking :issuer for a certificate for :domain. This usually takes under a minute, and this page updates on its own.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -2402,6 +2522,13 @@
         ],
         "plural": false
     },
+    "Automatic panel update failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Automatic sync is unavailable: :package is not installed.": {
         "panels": [
             "admin",
@@ -2433,6 +2560,13 @@
     "Automatic update settings saved": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Automatic update to :version failed": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -2482,8 +2616,21 @@
         ],
         "plural": false
     },
+    "Backing up…": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Backup": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Backup failed": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -2680,6 +2827,12 @@
         ],
         "plural": false
     },
+    "Browse folders": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Browser cache TTL": {
         "panels": [
             "admin",
@@ -2691,6 +2844,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Browsers warn before they open this address, because nobody vouches for a self-signed certificate. Give the panel a hostname below to replace it with a trusted one.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -2825,6 +2984,14 @@
     },
     "Certificate": {
         "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Certificate expiring or expired": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -2863,13 +3030,13 @@
     },
     "Certificate requested": {
         "panels": [
-            "admin",
             "customer"
         ],
         "plural": false
     },
     "Certificates": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -3026,6 +3193,18 @@
         ],
         "plural": false
     },
+    "Check that the name points to this server and that port 80 is open, then request it again after :time.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Check that the name points to this server and that port 80 is open, then request it again.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Check the files, then apply them. The change shows here after the page is opened again.": {
         "panels": [
             "admin",
@@ -3153,6 +3332,13 @@
         ],
         "plural": false
     },
+    "Choose an encryption from the list.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Choose an existing account.": {
         "panels": [
             "admin",
@@ -3168,6 +3354,13 @@
         "plural": false
     },
     "Choose either the systemd journal or log file paths.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose how to send: an SMTP server or this server's mail.": {
         "panels": [
             "admin",
             "customer"
@@ -3196,6 +3389,20 @@
         "plural": false
     },
     "Choose one of the listed values.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose what you want to hear about. Messages go to :address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose what you want to hear about. Messages go to your email address.": {
         "panels": [
             "admin",
             "customer"
@@ -3312,6 +3519,12 @@
     "Close a port again": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Close the folder :name": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -3592,6 +3805,12 @@
             "customer"
         ],
         "plural": true
+    },
+    "Could not be read": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
     },
     "Could not check for updates": {
         "panels": [
@@ -4021,6 +4240,13 @@
         ],
         "plural": false
     },
+    "Customer storage filling up": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Customer storage is :percent% full": {
         "panels": [
             "admin",
@@ -4403,7 +4629,20 @@
         ],
         "plural": false
     },
+    "Deleted folders stuck": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Deleting": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Deleting a backup…": {
         "panels": [
             "customer"
         ],
@@ -4442,7 +4681,13 @@
         ],
         "plural": false
     },
-    "Destination added — test the connection next": {
+    "Destination added — testing the connection…": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Destination saved — testing the connection…": {
         "panels": [
             "customer"
         ],
@@ -4780,6 +5025,13 @@
         ],
         "plural": false
     },
+    "Email": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Email address": {
         "panels": [
             "admin"
@@ -4793,10 +5045,40 @@
         ],
         "plural": false
     },
+    "Email is not set up. Alerts are listed here but not sent.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Email notifications are off.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Email notifications are off. Alerts are listed here but not sent.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Email notifications are off. Saving the settings turns them on again.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Email or username": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Email settings saved.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -4886,6 +5168,7 @@
     },
     "Encryption": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -4990,6 +5273,13 @@
         ],
         "plural": false
     },
+    "Enter a valid sender address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Enter an AS number such as AS13335.": {
         "panels": [
             "admin",
@@ -5012,6 +5302,13 @@
         "plural": false
     },
     "Enter the address as :address or :address_with_port.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter the mail server as a host name or an IP address.": {
         "panels": [
             "admin",
             "customer"
@@ -5556,6 +5853,12 @@
         ],
         "plural": false
     },
+    "Expired": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Expired :time": {
         "panels": [
             "admin",
@@ -5706,6 +6009,12 @@
         ],
         "plural": false
     },
+    "Failed for :count recipient|Failed for :count recipients": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
+    },
     "Failed now": {
         "panels": [
             "admin",
@@ -5723,6 +6032,12 @@
     "Failed · :when": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "Failing": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -6042,10 +6357,29 @@
         ],
         "plural": false
     },
+    "From :address": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "From MySQLTuner: :phrase": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "From address": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "From name": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -6105,7 +6439,6 @@
     },
     "Generate :name certificate": {
         "panels": [
-            "admin",
             "customer"
         ],
         "plural": false
@@ -6191,6 +6524,13 @@
         ],
         "plural": false
     },
+    "Got worse: :title": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Grow customer storage": {
         "panels": [
             "admin",
@@ -6240,6 +6580,12 @@
     "Hide log": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Hide the folders": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -6877,6 +7223,12 @@
         ],
         "plural": false
     },
+    "Last delivery failed: :error": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Last error log lines": {
         "panels": [
             "customer"
@@ -7126,6 +7478,12 @@
         ],
         "plural": false
     },
+    "Loading the folders…": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Local backups count against the disk quota.": {
         "panels": [
             "admin"
@@ -7334,6 +7692,13 @@
         ],
         "plural": false
     },
+    "Malware found": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Malware scan": {
         "panels": [
             "customer"
@@ -7436,6 +7801,13 @@
         ],
         "plural": false
     },
+    "MariaDB fell back to its last good settings": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "MariaDB is stopped. Restart starts it.": {
         "panels": [
             "admin",
@@ -7444,6 +7816,13 @@
         "plural": false
     },
     "MariaDB is stopped: values saved now take effect when it starts.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "MariaDB went back to its last good settings": {
         "panels": [
             "admin",
             "customer"
@@ -7554,6 +7933,13 @@
         ],
         "plural": false
     },
+    "Memory limit (MiB)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Metrics sampling has stopped": {
         "panels": [
             "admin",
@@ -7609,6 +7995,13 @@
         "plural": false
     },
     "Modules for PHP :version go back to the server default set.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Monitoring stopped": {
         "panels": [
             "admin",
             "customer"
@@ -8107,6 +8500,18 @@
         ],
         "plural": false
     },
+    "No alerts are sent by email until you save the settings again. The settings are kept.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "No alerts yet.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "No analysis has run yet.": {
         "panels": [
             "admin",
@@ -8208,6 +8613,12 @@
         ],
         "plural": false
     },
+    "No folders inside.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "No keys yet. Add a public key to log in without a password.": {
         "panels": [
             "customer"
@@ -8287,6 +8698,12 @@
         ],
         "plural": false
     },
+    "No other folders to leave out were found.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "No password: only this account can open the socket.": {
         "panels": [
             "admin",
@@ -8316,6 +8733,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "No result after a minute. Check that :unit is running.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8555,6 +8978,12 @@
         ],
         "plural": false
     },
+    "Not every folder is shown here. Type the path of a missing one in the field above.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Not from a package": {
         "panels": [
             "admin",
@@ -8628,6 +9057,12 @@
         ],
         "plural": false
     },
+    "Not sent": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Not set": {
         "panels": [
             "admin",
@@ -8644,6 +9079,7 @@
     },
     "Not set up": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -8708,6 +9144,12 @@
         ],
         "plural": false
     },
+    "Nothing sent yet": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Nothing to add: the records already exist.": {
         "panels": [
             "admin",
@@ -8730,6 +9172,41 @@
     },
     "Nothing yet. Changes you make to sites, databases and settings appear here.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notifications": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notifications are not being delivered": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notifications are not set up on this server yet, so nothing is sent.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notifications by email are working.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Notify worker": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -9050,6 +9527,13 @@
         ],
         "plural": false
     },
+    "Open in the panel": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Open only to some addresses: :ports.": {
         "panels": [
             "admin",
@@ -9071,7 +9555,19 @@
         ],
         "plural": false
     },
+    "Open settings": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Open the Certificate tab to retry": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Open the folder :name": {
         "panels": [
             "customer"
         ],
@@ -9100,6 +9596,19 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Open your profile": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Opened": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -9373,6 +9882,13 @@
         ],
         "plural": false
     },
+    "Page in the panel: :path": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Panel": {
         "panels": [
             "admin",
@@ -9386,6 +9902,12 @@
         ],
         "plural": false
     },
+    "Panel address": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Panel address and certificate": {
         "panels": [
             "admin",
@@ -9393,13 +9915,21 @@
         ],
         "plural": false
     },
-    "Panel certificate": {
+    "Panel service logs": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
-    "Panel service logs": {
+    "Panel update :version is available": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Panel update available": {
         "panels": [
             "admin",
             "customer"
@@ -9429,6 +9959,7 @@
     },
     "Password": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -9494,7 +10025,6 @@
     },
     "Paths inside the site folder, not backed up.": {
         "panels": [
-            "admin",
             "customer"
         ],
         "plural": false
@@ -9581,6 +10111,18 @@
     "Plan usage": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "Point a DNS record for this name at this server first. :issuer checks the name over port 80, so that port must be reachable from the internet.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Point an A record for this name at :address first. :issuer checks the name over port 80, so that port must be reachable from the internet.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -9933,13 +10475,32 @@
         ],
         "plural": false
     },
+    "Reboot or service restart needed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Recent activity": {
         "panels": [
             "customer"
         ],
         "plural": false
     },
+    "Recent alerts": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Recent calls": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Recipients": {
         "panels": [
             "admin"
         ],
@@ -10200,8 +10761,15 @@
         ],
         "plural": false
     },
+    "Request certificate": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Request failed": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -10210,6 +10778,18 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Requesting a certificate": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Requesting…": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -10263,6 +10843,19 @@
         "plural": false
     },
     "Resolved": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Resolved :time": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Resolved: :title": {
         "panels": [
             "admin",
             "customer"
@@ -10406,6 +10999,18 @@
         ],
         "plural": false
     },
+    "Restart the panel notify worker": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Restart the panel notify worker?": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Restart the panel task worker": {
         "panels": [
             "admin"
@@ -10510,6 +11115,13 @@
         "plural": false
     },
     "Restore default": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Restore failed": {
         "panels": [
             "admin",
             "customer"
@@ -10621,6 +11233,12 @@
     "Restoring the default php.ini…": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Restoring…": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -11068,6 +11686,19 @@
         ],
         "plural": false
     },
+    "Save the email settings before sending a test message.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Save your changes before sending a test message.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Save, takes effect at the next restart": {
         "panels": [
             "admin",
@@ -11085,6 +11716,12 @@
     "Saved :date": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Saved, but the connection test did not start": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -11347,6 +11984,13 @@
         ],
         "plural": false
     },
+    "Security updates waiting": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "See the MariaDB settings made on the MariaDB page": {
         "panels": [
             "admin",
@@ -11400,6 +12044,42 @@
         ],
         "plural": false
     },
+    "Self-signed, made when the panel was installed": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Send a test message": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Send through": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Sending…": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Sends to the mail server on this host without a password. The panel does not install one, and mail sent straight from a hosting server is often treated as spam.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Sent to :count recipient|Sent to :count recipients": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
+    },
     "Server": {
         "panels": [
             "admin",
@@ -11416,6 +12096,13 @@
     "Server (root)": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Server address missing": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -11478,7 +12165,21 @@
         ],
         "plural": false
     },
+    "Service down": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Service is not running": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Service keeps restarting": {
         "panels": [
             "admin",
             "customer"
@@ -11560,6 +12261,19 @@
     },
     "Set up backups": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Set up email": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Set up notifications": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -11708,6 +12422,13 @@
     },
     "Sign-in": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sign-in from a new address: :login": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -11965,6 +12686,12 @@
         ],
         "plural": false
     },
+    "Started :time": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Started by": {
         "panels": [
             "admin"
@@ -11987,6 +12714,12 @@
     "Starts once the site has a trusted certificate; switch it off and on to start it now": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "State": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12125,6 +12858,12 @@
         "plural": false
     },
     "Stored at an unknown time; last successful check :checked.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Stored; leave empty to keep it": {
         "panels": [
             "admin"
         ],
@@ -12452,6 +13191,19 @@
         ],
         "plural": false
     },
+    "Test message": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Test message sent to :address": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Test the connection to :name?": {
         "panels": [
             "customer"
@@ -12459,6 +13211,12 @@
         "plural": false
     },
     "Testing the connection…": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Testing…": {
         "panels": [
             "customer"
         ],
@@ -12551,6 +13309,12 @@
     "That rule no longer exists.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "That scan did not finish because the scanner ran out of memory. The next scan repeats it.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -12841,6 +13605,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The certificate request for :domain failed.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -13244,9 +14014,9 @@
         ],
         "plural": false
     },
-    "The hostname must already point to this server. Issuance may take a minute.": {
+    "The folders could not be read. Type the path in the field above instead.": {
         "panels": [
-            "admin"
+            "customer"
         ],
         "plural": false
     },
@@ -13412,6 +14182,12 @@
         ],
         "plural": false
     },
+    "The name you open the panel at. A trusted certificate is issued for a name, never for an IP address.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The new limit of :cap MB is not applied yet.": {
         "panels": [
             "admin",
@@ -13499,7 +14275,19 @@
         ],
         "plural": false
     },
+    "The panel cannot report that it is down itself. When the server, the panel or its database is not running, nothing is sent.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The panel goes into maintenance for a few minutes while it upgrades. A snapshot is taken first, and a failed upgrade is rolled back automatically.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel has a trusted certificate for :domain.": {
         "panels": [
             "admin"
         ],
@@ -13531,6 +14319,12 @@
         ],
         "plural": false
     },
+    "The panel keeps serving the certificate it had.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The panel lookup worker restarted.": {
         "panels": [
             "admin"
@@ -13544,6 +14338,24 @@
         "plural": false
     },
     "The panel lookup worker was not restarted": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel notify worker restarted.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel notify worker restarts in a moment.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel notify worker was not restarted": {
         "panels": [
             "admin"
         ],
@@ -13630,6 +14442,13 @@
         ],
         "plural": false
     },
+    "The password can be at most 255 characters.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The password was not changed": {
         "panels": [
             "admin"
@@ -13678,6 +14497,13 @@
         "plural": false
     },
     "The pool settings are being reset to the defaults.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The port must be a number from 1 to 65535.": {
         "panels": [
             "admin",
             "customer"
@@ -13740,6 +14566,12 @@
         ],
         "plural": false
     },
+    "The request did not finish.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The request timeout must be a whole number of seconds.": {
         "panels": [
             "admin",
@@ -13789,6 +14621,13 @@
         ],
         "plural": false
     },
+    "The scan was stopped because the scanner ran out of memory. Raise \":setting\" on the :tab tab.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The scanner is switched off on this server.": {
         "panels": [
             "customer"
@@ -13803,6 +14642,13 @@
         "plural": false
     },
     "The secret key is 8 to 256 characters without spaces.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The sender name must be one line of at most 100 characters.": {
         "panels": [
             "admin",
             "customer"
@@ -14188,6 +15034,18 @@
         ],
         "plural": false
     },
+    "The test goes to the email address on your profile.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The test message was not sent: :error": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The upgrade was interrupted. Run :command on the server, or see :log.": {
         "panels": [
             "admin",
@@ -14203,6 +15061,13 @@
         "plural": false
     },
     "The upload size must be between :min and :max MB.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The user name can be at most 255 characters.": {
         "panels": [
             "admin",
             "customer"
@@ -14570,6 +15435,13 @@
         ],
         "plural": false
     },
+    "This is message :count within an hour. Further alerts are not sent until an hour has passed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This is more than :share % of the server memory, which PHP and the web servers share.": {
         "panels": [
             "admin",
@@ -14733,6 +15605,12 @@
         ],
         "plural": false
     },
+    "This replaces the certificate for :domain: the panel serves one certificate, so browsers will warn at that name afterwards.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "This replaces the current content and cannot be undone.": {
         "panels": [
             "customer"
@@ -14760,6 +15638,12 @@
     "This server (backups folder, counts against your disk quota)": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "This server's mail": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -15030,9 +15914,21 @@
         ],
         "plural": false
     },
+    "Trusted": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Trusts the server's identity (host key) the first time; after that a changed key is refused until you trust it. Then writes and removes a test file using your backup key.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Try again": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -15093,6 +15989,18 @@
     "Turn off": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "Turn off email notifications": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turn off email notifications?": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -15380,6 +16288,13 @@
         ],
         "plural": false
     },
+    "Updates": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Updating": {
         "panels": [
             "customer"
@@ -15565,6 +16480,12 @@
         ],
         "plural": false
     },
+    "User name": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Username": {
         "panels": [
             "admin",
@@ -15706,6 +16627,12 @@
         ],
         "plural": false
     },
+    "Waiting for the mail server…": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Waiting to clone to :database…": {
         "panels": [
             "admin",
@@ -15716,6 +16643,12 @@
     "Waiting to clone to a new database…": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Waiting to start": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -15860,6 +16793,12 @@
         ],
         "plural": false
     },
+    "Working · last sent :time": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Writes a compressed SQL file into the :folder folder of your files (:path over SFTP). Download it with SFTP or the file manager.": {
         "panels": [
             "customer"
@@ -15899,6 +16838,13 @@
         ],
         "plural": false
     },
+    "You can choose what you receive in your profile.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "You can give a user access later from the database's menu.": {
         "panels": [
             "customer"
@@ -15915,6 +16861,12 @@
     "You have a key. Turn SFTP/SSH password login off so only your keys work.": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "You opened the panel at :current, where browsers still warn. Use :address from now on; you will sign in again there.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -16767,12 +17719,6 @@
         ],
         "plural": false
     },
-    "self-signed (packaged)": {
-        "panels": [
-            "admin"
-        ],
-        "plural": false
-    },
     "server address": {
         "panels": [
             "admin"
@@ -16912,7 +17858,7 @@
         ],
         "plural": false
     },
-    "the backup server's identity (host key) changed. Check the destination; if you expect the change, use Trust new key.": {
+    "the backup server's identity (host key) is not trusted yet or has changed. Test the destination's connection; if it reports a changed key and you expect the change, use Trust new key.": {
         "panels": [
             "admin",
             "customer"
@@ -17032,6 +17978,20 @@
         "plural": false
     },
     "the new database went over the size limit before the job started, so it is locked.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the scan stopped while scanning this account: the scanner ran out of memory": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the scanner ran out of memory": {
         "panels": [
             "admin",
             "customer"
