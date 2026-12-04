@@ -11293,7 +11293,7 @@
         ],
         "plural": false
     },
-    "Reveal backup password": {
+    "Reveal password": {
         "panels": [
             "customer"
         ],

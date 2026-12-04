@@ -1547,7 +1547,7 @@
   "Retry suspension": "Повторить приостановку",
   "Returns the packages and the panel database to the snapshot taken before the upgrade. Asks for confirmation.": "Возвращает пакеты и базу данных панели к снимку, созданному перед обновлением. Запрашивает подтверждение.",
   "Returns to version": "Возврат к версии",
-  "Reveal backup password": "Показать пароль резервных копий",
+  "Reveal password": "Показать пароль",
   "Review in the malware scanner": "Просмотреть в сканере вредоносного кода",
   "Reviewed.": "Проверено.",
   "Revoke": "Отозвать",
