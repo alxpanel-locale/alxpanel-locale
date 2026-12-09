@@ -1187,6 +1187,13 @@
         ],
         "plural": false
     },
+    "A backup or another job of this account is running. Try again when it has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A backup or restore of this account is already running. Try again when it has finished.": {
         "panels": [
             "admin",
@@ -1255,6 +1262,26 @@
     },
     "A code from your phone is asked at sign-in": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "A copy is being made: :site": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "A copy of this site is being made.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A copy of this site is still running.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -1450,6 +1477,12 @@
     "A site disk usage measurement running now is dropped. Sites show their usage again after the next measurement.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "A site that no longer exists": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -1920,6 +1953,13 @@
         "plural": false
     },
     "Address :address is no longer on this server; affected: :sites and :more more": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Address of the copy": {
         "panels": [
             "admin",
             "customer"
@@ -4105,6 +4145,12 @@
         ],
         "plural": false
     },
+    "Copied from": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Copies the tables and data into a new database. Users with access to this one get the same access to the copy.": {
         "panels": [
             "customer"
@@ -4125,6 +4171,13 @@
         ],
         "plural": false
     },
+    "Copy :site": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Copy command": {
         "panels": [
             "admin",
@@ -4139,9 +4192,98 @@
         ],
         "plural": false
     },
+    "Copy failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copy site": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copy the database again?": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copy the files again?": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Copy the public key": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Copying :site to :copy…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying database :source to :target…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying the database failed: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying the database to :target…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying the database…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying the files failed: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying the files of :site…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying the files…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Copying…": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -4510,6 +4652,13 @@
         ],
         "plural": false
     },
+    "Cron jobs, certificates and backup schedules are not copied.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Cron, long-running processes and the Valkey cache.": {
         "panels": [
             "admin"
@@ -4736,6 +4885,13 @@
         ],
         "plural": false
     },
+    "Database :source was copied to :target.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Database access changed": {
         "panels": [
             "customer"
@@ -4774,6 +4930,13 @@
     },
     "Database space reclaimed": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Database to copy": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -7651,6 +7814,18 @@
         ],
         "plural": false
     },
+    "Its database is :database, with user :user.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Its database is :database.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Its only backups were kept on the lost server.": {
         "panels": [
             "admin",
@@ -7682,6 +7857,13 @@
     "Jails on": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Job": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -8608,6 +8790,13 @@
         ],
         "plural": false
     },
+    "Measuring the site…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Measuring…": {
         "panels": [
             "admin"
@@ -8982,12 +9171,14 @@
     },
     "New database name": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
     },
     "New database user": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -9092,6 +9283,13 @@
     "Nginx only": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Nightly clean-up": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -10311,6 +10509,13 @@
         "plural": false
     },
     "Only a failed FTP account can be retried.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Only a failed copy can be tried again.": {
         "panels": [
             "admin",
             "customer"
@@ -11752,6 +11957,13 @@
     "Releasing creates the account's cron jobs and background processes and lets its backups run again. The next backup of a site or database that was not restored replaces its history off-site with an empty copy, so restore first.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Reload": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13847,6 +14059,13 @@
         ],
         "plural": false
     },
+    "Site copy": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Site created": {
         "panels": [
             "customer"
@@ -14157,7 +14376,8 @@
     },
     "Step:": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -14924,6 +15144,13 @@
         ],
         "plural": false
     },
+    "The account has room for a copy of this site.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The account is no longer active.": {
         "panels": [
             "admin",
@@ -15246,6 +15473,40 @@
         ],
         "plural": false
     },
+    "The copy is exact. Its configuration files still name the original database and address: change them in the copy before you use it, or it will work with the live site's data.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The copy needs :need files and the account's file limit leaves room for :free.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The copy needs :need of disk space and the account has :free free.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The copy needs :size of disk space and :files files, and the account has room for it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The copy will be tried again.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The cron job is being deleted.": {
         "panels": [
             "admin",
@@ -15355,6 +15616,26 @@
         ],
         "plural": false
     },
+    "The database of the copy is not active.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The database of the copy is over its size limit and read-only, so the copy cannot be tried again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The database of this copy is loaded again from the original database, and any changes made in it are lost.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The database of this task no longer exists.": {
         "panels": [
             "admin",
@@ -15370,6 +15651,20 @@
         "plural": false
     },
     "The database user limit for this plan has been reached.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The database was copied to :target.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The database was copied.": {
         "panels": [
             "admin",
             "customer"
@@ -15505,6 +15800,26 @@
         "plural": false
     },
     "The files could not be listed: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The files of :site were copied.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The files of this copy are replaced by the original site's files again, and any changes made in the copy are lost.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The files were copied.": {
         "panels": [
             "admin",
             "customer"
@@ -15938,6 +16253,13 @@
         ],
         "plural": false
     },
+    "The name must be a single line.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The name must be inside the zone :zone.": {
         "panels": [
             "admin",
@@ -16076,6 +16398,13 @@
         ],
         "plural": false
     },
+    "The panel is being updated. This page reloads when it is done.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The panel is being upgraded": {
         "panels": [
             "admin",
@@ -16085,7 +16414,8 @@
     },
     "The panel is restarting; this page reloads when it is back.": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -16174,6 +16504,13 @@
         "plural": false
     },
     "The panel uses a self-signed certificate, so browsers warn. Point a hostname at this server and issue a trusted one.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The panel was updated. Reload this page to continue.": {
         "panels": [
             "admin",
             "customer"
@@ -16860,6 +17197,13 @@
         ],
         "plural": false
     },
+    "The site is being changed. Try again when that has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site is being deleted.": {
         "panels": [
             "admin",
@@ -16971,6 +17315,13 @@
         ],
         "plural": false
     },
+    "The site this copy was made from no longer exists.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site's .user.ini is deleted, including lines this form does not show.": {
         "panels": [
             "admin",
@@ -17000,6 +17351,20 @@
     "The sites' DNS must already point to this server, or the orders fail.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The size of this site could not be measured, so the copy cannot be checked against the account's limits.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The size of this site is not known yet. Try again in a few minutes.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -17347,6 +17712,13 @@
         ],
         "plural": false
     },
+    "This account is being restored from its backups. Try again when that has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This account is deleted or being deleted and can no longer be changed.": {
         "panels": [
             "admin",
@@ -17397,6 +17769,13 @@
         "plural": false
     },
     "This database is not locked.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This database is over its size limit and read-only, so it cannot be copied.": {
         "panels": [
             "admin",
             "customer"
@@ -17906,6 +18285,25 @@
     },
     "This site has no :name certificate yet. Get a free one: point the domain to this server, then use Generate below.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "This site is a copy of :site made on :date.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "This site was copied on :date from a site that no longer exists.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "This site's PHP version is no longer offered on this server, so the copy cannot be made. Change the site's PHP version first.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -18460,6 +18858,13 @@
         ],
         "plural": false
     },
+    "Unknown database.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Unknown grant.": {
         "panels": [
             "admin",
@@ -18958,6 +19363,41 @@
         ],
         "plural": false
     },
+    "Waiting to copy database :source to :target…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Waiting to copy the database to :target…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Waiting to copy the database…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Waiting to copy the files of :site…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Waiting to copy the files…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Waiting to start": {
         "panels": [
             "customer"
@@ -19317,6 +19757,13 @@
         "plural": false
     },
     "Your own filter and log files.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your own name for this job, shown in the list. Optional.": {
         "panels": [
             "admin",
             "customer"
@@ -20275,7 +20722,35 @@
         ],
         "plural": false
     },
+    "the copy did not fit in the account's disk space or file limit.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "the copy holds more data than the database size limit of your plan allows.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the copy ran out of the account's memory. Raise the plan's memory limit.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the copy stopped unexpectedly.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the copy took too long.": {
         "panels": [
             "admin",
             "customer"
@@ -20366,7 +20841,28 @@
         ],
         "plural": false
     },
+    "the new database was not ready within :hours hours, so the copy never started.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "the new database went over the size limit before the job started, so it is locked.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the new site was not ready within :hours hours, so the copy never started.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the original site or the copy, or one of their folders, was not found.": {
         "panels": [
             "admin",
             "customer"
