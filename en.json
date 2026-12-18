@@ -34,6 +34,20 @@
         ],
         "plural": false
     },
+    "\":name\" belongs to the mail server and is set by turning mail on or off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "\":name\" belongs to webmail and is set by turning webmail on or off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "\":name\" is a built-in jail.": {
         "panels": [
             "admin",
@@ -49,6 +63,13 @@
         "plural": false
     },
     "\":path\" must be an absolute path.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "(bounce)": {
         "panels": [
             "admin",
             "customer"
@@ -223,9 +244,23 @@
         ],
         "plural": false
     },
+    ":account: sending limit reached": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":account: sites": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    ":address (mailbox full)": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -235,7 +270,41 @@
         ],
         "plural": false
     },
+    ":address created. Applying it takes a moment.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    ":address deleted.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":address is a forwarder. Forward to a mailbox or to an address elsewhere.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":address is in one of this account's mail domains but is no mailbox.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":address is not an address this site may use.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":address is not an e-mail address this server can forward to.": {
         "panels": [
             "admin",
             "customer"
@@ -276,6 +345,12 @@
         ],
         "plural": false
     },
+    ":address saved.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     ":alert (:transport)": {
         "panels": [
             "admin",
@@ -303,6 +378,12 @@
         ],
         "plural": false
     },
+    ":count DNS record of :hostname needs fixing: other servers may refuse its mail.|:count DNS records of :hostname need fixing: other servers may refuse its mail.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
+    },
     ":count account hit the result cap|:count accounts hit the result cap": {
         "panels": [
             "admin",
@@ -318,6 +399,13 @@
         "plural": true
     },
     ":count account partly not scanned|:count accounts partly not scanned": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count account with mail|:count accounts with mail": {
         "panels": [
             "admin",
             "customer"
@@ -549,6 +637,88 @@
         ],
         "plural": true
     },
+    ":count mailbox can no longer receive, send or be read.|:count mailboxes can no longer receive, send or be read.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
+    },
+    ":count mailbox|:count mailboxes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message as last listed; the server lists the queue again and deletes what is the account's then. They are deleted without a bounce to their senders. This cannot be undone.|:count messages as last listed; the server lists the queue again and deletes what is the account's then. They are deleted without a bounce to their senders. This cannot be undone.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message is being delivered again.|:count messages are being delivered again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message of the account stayed in the queue: its queue id is not one Postfix takes.|:count messages of the account stayed in the queue: their queue id is not one Postfix takes.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message waiting in the mail queue|:count messages waiting in the mail queue": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message waiting in the queue stays there and goes out when mail is turned on again.|:count messages waiting in the queue stay there and go out when mail is turned on again.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
+    },
+    ":count message waits in the queue, :deferred of them deferred and to be retried.|:count messages wait in the queue, :deferred of them deferred and to be retried.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message waits in the queue.|:count messages wait in the queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message waits in the queue; how many are deferred is not known right now.|:count messages wait in the queue; how many are deferred is not known right now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message was deleted from the queue.|:count messages were deleted from the queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count message was handed to Postfix to delete; one that had left the queue meanwhile was skipped.|:count messages were handed to Postfix to delete; any that had left the queue meanwhile were skipped.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     ":count minute|:count minutes": {
         "panels": [
             "admin",
@@ -570,6 +740,13 @@
         "plural": true
     },
     ":count month|:count months": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count more account also hit a limit in this range.|:count more accounts also hit a limit in this range.": {
         "panels": [
             "admin",
             "customer"
@@ -659,6 +836,13 @@
         "plural": true
     },
     ":count queued|:count queued": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":count record needs attention|:count records need attention": {
         "panels": [
             "admin",
             "customer"
@@ -808,6 +992,34 @@
         ],
         "plural": false
     },
+    ":done of :requested messages are being delivered again; :gone had left the queue and Postfix refused the others. Check that it is running, then try again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":done of :requested messages are being delivered again; Postfix refused the others. Check that it is running, then try again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":done of :requested messages are being delivered again; the others had left the queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":done of :requested messages were deleted from the queue; the others had left it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":done of :total accounts rebuilt.": {
         "panels": [
             "admin"
@@ -817,6 +1029,13 @@
     ":done of :total done": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    ":dynamic: keeps idle processes ready, at least one (the default). :ondemand: starts processes only when requests arrive and saves memory, but on a site with few visitors a request can, rarely, wait up to a minute.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -876,6 +1095,13 @@
         "plural": false
     },
     ":jail on": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":kb KB": {
         "panels": [
             "admin",
             "customer"
@@ -948,13 +1174,6 @@
         ],
         "plural": true
     },
-    ":ondemand: starts processes only when requests arrive (saves memory). :dynamic: keeps some processes ready (faster under steady traffic).": {
-        "panels": [
-            "admin",
-            "customer"
-        ],
-        "plural": false
-    },
     ":percent used": {
         "panels": [
             "admin"
@@ -1021,6 +1240,13 @@
         "plural": false
     },
     ":range is the range of customer account user IDs.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":running of :total services running": {
         "panels": [
             "admin",
             "customer"
@@ -1105,6 +1331,12 @@
         ],
         "plural": true
     },
+    ":type record of :name: set it at the DNS host, as the DNS page shows it.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     ":unit is :state": {
         "panels": [
             "admin",
@@ -1138,6 +1370,13 @@
         ],
         "plural": true
     },
+    ":used of :limit": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":used of :limit used": {
         "panels": [
             "admin",
@@ -1168,6 +1407,12 @@
     ":version (end of life) · updating…": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    ":version is available.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -1251,6 +1496,13 @@
         ],
         "plural": false
     },
+    "A catch-all also receives the spam sent to made-up addresses, which can be a lot.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A certificate is already being issued.": {
         "panels": [
             "admin",
@@ -1330,6 +1582,13 @@
         ],
         "plural": false
     },
+    "A forwarder needs at least one destination.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A jail fail2ban ships in :file.": {
         "panels": [
             "admin",
@@ -1351,13 +1610,66 @@
         ],
         "plural": false
     },
+    "A mail domain is on two accounts, :first and :second: remove it from one of them.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "A mail port is in use by another program.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "A mail server change is running. Try again when it has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A mail server change is under way.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A mailbox cannot forward to itself.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A new restore holds only the items that failed, with the same time as before.": {
         "panels": [
             "admin"
         ],
         "plural": false
     },
+    "A newer webmail is out that needs a newer panel. Update the panel to get it.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "A newer webmail needs a newer panel": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A number of bytes, or with :k, :m or :g, for example :example.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A panel update was running on the server. Try again when it has finished.": {
         "panels": [
             "admin",
             "customer"
@@ -1452,6 +1764,13 @@
         ],
         "plural": false
     },
+    "A restore can take at most :max mailboxes at a time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "A restore failed": {
         "panels": [
             "admin",
@@ -1486,6 +1805,13 @@
         "plural": false
     },
     "A scheduled scan starts within 4 hours of its time (not past midnight); if the server is off or busy then, it waits for the next day.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A selected message is not in the mail queue. Refresh the list and select again.": {
         "panels": [
             "admin",
             "customer"
@@ -1655,6 +1981,13 @@
         ],
         "plural": false
     },
+    "Account :id, no longer in the panel": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Account :username is being deleted: its sites keep the address until the delete finishes.": {
         "panels": [
             "admin",
@@ -1669,6 +2002,13 @@
         ],
         "plural": false
     },
+    "Account at its sending limit": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Account logs": {
         "panels": [
             "admin",
@@ -1677,6 +2017,13 @@
         "plural": false
     },
     "Account out of memory": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Account's mail left out by the mail server": {
         "panels": [
             "admin",
             "customer"
@@ -1718,6 +2065,27 @@
     "Accounts that failed": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Accounts that hit their sending limit, last 24 hours": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Accounts that hit their sending limit, last 30 days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Accounts that hit their sending limit, last 7 days": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -1763,6 +2131,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Activity": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -1918,6 +2292,13 @@
         ],
         "plural": false
     },
+    "Add these records at the DNS host of the domain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Add this key to the authorised keys of that user, then test the connection.": {
         "panels": [
             "admin"
@@ -1966,7 +2347,8 @@
     },
     "Address": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -1981,6 +2363,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Address :address, checked :time.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -2124,6 +2512,19 @@
         ],
         "plural": false
     },
+    "All mailboxes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "All mailboxes (:count)": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "All of them use this one instance. Give each site its own database number, 0 to 15, or the sites overwrite one another. WordPress uses database 0, and Laravel 0 and 1, unless told otherwise.": {
         "panels": [
             "admin",
@@ -2160,6 +2561,19 @@
     "All users": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "All your mailboxes and the sending figures are on the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "All your mailboxes in one backup, on a schedule you choose. A restore adds the messages back into a mailbox; nothing in it is removed.": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -2312,6 +2726,26 @@
         ],
         "plural": false
     },
+    "An address can forward to at most :max destinations.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "An address that is no mailbox and sends what it receives on to other addresses.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "An auto-reply needs a subject and a text.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "An encrypted copy of this server's settings and accounts, kept off the server.": {
         "panels": [
             "admin",
@@ -2402,6 +2836,13 @@
         ],
         "plural": false
     },
+    "Another change of the mail queue is under way. Try again when it has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Another change to this account's sites is still being applied.": {
         "panels": [
             "admin",
@@ -2422,6 +2863,20 @@
         ],
         "plural": false
     },
+    "Another mail change was running on the server. Try again in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Another mail server change is under way. Try again when it has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Another upgrade or rollback is running.": {
         "panels": [
             "admin",
@@ -2436,9 +2891,23 @@
         ],
         "plural": false
     },
+    "Any state": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Any status": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Appears once the server has applied your mail settings.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -2508,6 +2977,19 @@
         ],
         "plural": false
     },
+    "Apply again once the cause is fixed.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Apply filters": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Applying changes…": {
         "panels": [
             "admin",
@@ -2522,6 +3004,12 @@
         "plural": false
     },
     "Applying installs the lost server's SSH host keys and restarts SSH, so clients that knew the lost server connect without a warning. A client that has already connected to this server warns once.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Applying installs the mail server when it is missing, puts the lost server's DKIM keys back, turns mail on with the saved settings and applies every rebuilt account. Mailboxes start empty: their mail comes back through restores.": {
         "panels": [
             "admin"
         ],
@@ -2582,7 +3070,35 @@
         ],
         "plural": false
     },
+    "Applying your mail changes…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Applying your mail settings again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Applying…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Arriving": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "As a folder Restored :date in the mailbox (recommended)": {
         "panels": [
             "admin",
             "customer"
@@ -2817,6 +3333,12 @@
         ],
         "plural": true
     },
+    "At most :max MB, your disk limit.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "At most :max.": {
         "panels": [
             "admin",
@@ -2838,6 +3360,19 @@
         "plural": false
     },
     "Auto": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Auto-reply": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Auto-reply on": {
         "panels": [
             "admin",
             "customer"
@@ -3072,6 +3607,12 @@
         ],
         "plural": false
     },
+    "Backups of your mail": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Backups run at most every 12 hours.": {
         "panels": [
             "admin",
@@ -3148,6 +3689,25 @@
         ],
         "plural": false
     },
+    "Before you set up": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Before you turn mail on": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Being delivered": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Block": {
         "panels": [
             "admin",
@@ -3156,6 +3716,13 @@
         "plural": false
     },
     "Blocked source": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Bounced": {
         "panels": [
             "admin",
             "customer"
@@ -3230,6 +3797,55 @@
     "Bundles are paused until this location is tested and set up.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Busiest accounts, last 24 hours": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest accounts, last 30 days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest accounts, last 7 days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest mailboxes, last 24 hours": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest mailboxes, last 30 days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest mailboxes, last 7 days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "By mailbox, last 30 days": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -3348,6 +3964,34 @@
         "plural": false
     },
     "Cannot read :files: jails set there are not shown, and saving is refused until it is fixed or removed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Cannot send": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Catch-all": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Catch-all for :domain": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Catch-all: :address": {
         "panels": [
             "admin",
             "customer"
@@ -3499,6 +4143,12 @@
         ],
         "plural": false
     },
+    "Change size limit": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Change the server clock from :from to :to? This affects logins, scheduled jobs and certificates.": {
         "panels": [
             "admin",
@@ -3524,6 +4174,19 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Changes go out as queued tasks, so applying takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Changes made by hand to the mail server's configuration files are overwritten when these settings are saved or mail is turned on.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -3585,6 +4248,25 @@
         ],
         "plural": false
     },
+    "Check": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Check DNS now": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Check again": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Check now": {
         "panels": [
             "admin",
@@ -3637,15 +4319,35 @@
         ],
         "plural": false
     },
+    "Checked :time": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Checked for updates :time.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Checking for updates… this can take a few minutes.": {
         "panels": [
             "admin"
         ],
         "plural": false
     },
+    "Checking. The results show here in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Checking…": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -3702,6 +4404,13 @@
         ],
         "plural": false
     },
+    "Choose a queue from the list.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Choose a stock or a custom jail.": {
         "panels": [
             "admin",
@@ -3737,6 +4446,13 @@
         ],
         "plural": false
     },
+    "Choose an account from the list.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Choose an encryption from the list.": {
         "panels": [
             "admin",
@@ -3745,6 +4461,13 @@
         "plural": false
     },
     "Choose an existing account.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose at least one mailbox to restore.": {
         "panels": [
             "admin",
             "customer"
@@ -4486,6 +5209,13 @@
         ],
         "plural": false
     },
+    "Could not read the mail status.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Could not read the outgoing rules.": {
         "panels": [
             "admin",
@@ -4536,7 +5266,8 @@
     },
     "Create": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -4614,6 +5345,18 @@
     "Create links that sign in to any customer's panel without a password or two-factor code.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Create one for each address that should receive mail.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Create one to send the mail of an address on to other addresses.": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -4904,6 +5647,19 @@
         ],
         "plural": false
     },
+    "Customers add forwarders on their Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Customers add mailboxes on their Mail page.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Customers can sign in again and the held scheduled work runs. Enter your password to end the recovery.": {
         "panels": [
             "admin"
@@ -4972,7 +5728,21 @@
         ],
         "plural": false
     },
+    "DNS": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "DNS only": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "DNS ready": {
         "panels": [
             "admin",
             "customer"
@@ -4994,6 +5764,13 @@
         "plural": false
     },
     "DNS records": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "DNS records of :domain": {
         "panels": [
             "admin",
             "customer"
@@ -5182,12 +5959,32 @@
         ],
         "plural": false
     },
+    "Deferred": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Delete": {
         "panels": [
             "admin",
             "customer"
         ],
         "plural": false
+    },
+    "Delete :address?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Delete :count message from the queue?|Delete :count messages from the queue?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
     },
     "Delete :name?": {
         "panels": [
@@ -5222,6 +6019,13 @@
     "Delete accounts and everything in them. Cannot be undone.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Delete all": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -5264,6 +6068,20 @@
         ],
         "plural": false
     },
+    "Delete selected": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Delete the :count message in the queue?|Delete all :count messages in the queue?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     "Delete the :jail jail?": {
         "panels": [
             "admin",
@@ -5277,7 +6095,41 @@
         ],
         "plural": false
     },
+    "Delete the forwarders of this domain first.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Delete the mail backups kept on this server": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Delete the mailboxes of this domain first.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Delete the queued mail of :account?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Delete this access rule?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Delete this account's mail": {
         "panels": [
             "admin",
             "customer"
@@ -5350,7 +6202,21 @@
         ],
         "plural": false
     },
+    "Deleting from the mail queue…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Deleting the :jail jail…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Deleting the account's queued mail. This takes a moment.": {
         "panels": [
             "admin",
             "customer"
@@ -5364,6 +6230,27 @@
         "plural": false
     },
     "Deleting the backup failed: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Deleting the mail backups failed: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Deleting the selected messages. This takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Deleting the whole queue. This takes a moment.": {
         "panels": [
             "admin",
             "customer"
@@ -5484,6 +6371,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Discard": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -5616,6 +6509,13 @@
         ],
         "plural": false
     },
+    "Domains": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Don't choose :mode: the site redirects to :protocol on the server, so :mode would cause a redirect loop.": {
         "panels": [
             "admin",
@@ -5690,7 +6590,19 @@
         ],
         "plural": false
     },
+    "Each incoming message gets a spam score. From the first score below it goes to the mailbox's Junk folder; from the second it is refused.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Each limit follows the plan unless set here.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Each mailbox may send this many messages an hour, counted per recipient. An account's own limit is set on its plan and on the account.": {
         "panels": [
             "admin"
         ],
@@ -5717,6 +6629,12 @@
     "Edit": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Edit :address": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -5868,7 +6786,26 @@
         ],
         "plural": false
     },
+    "Empty = plan default (:value); 0 means the account cannot send.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Empty = plan default; 0 means the account cannot send.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Empty = the default. -1 bans for good.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Empty at :time.": {
         "panels": [
             "admin",
             "customer"
@@ -6009,6 +6946,20 @@
         ],
         "plural": false
     },
+    "Enter a host name, like :example.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter a plain e-mail address, like :example.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Enter a single IP address.": {
         "panels": [
             "admin",
@@ -6079,6 +7030,13 @@
         ],
         "plural": false
     },
+    "Enter each destination as an e-mail address.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Enter only the address, without a path. The bucket name goes in the Bucket field.": {
         "panels": [
             "admin",
@@ -6103,6 +7061,40 @@
     "Enter the panel address as :scheme followed by a host name or an IP address and an optional port, such as :example.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter the password for the relay login.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter the relay login that goes with the password.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter the relay port.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter the relay's host name: its certificate cannot be checked against an IP address. Or turn off the certificate check.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Enter these settings in the mail app on your phone or computer.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -6370,6 +7362,13 @@
         ],
         "plural": false
     },
+    "Every chosen mailbox was already restored from this backup.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Every client": {
         "panels": [
             "admin"
@@ -6406,6 +7405,12 @@
     "Every hour": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Every mail backup kept on this server is deleted. Backups at other destinations stay.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -6833,6 +7838,13 @@
         ],
         "plural": false
     },
+    "Failed: :list.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Failing": {
         "panels": [
             "admin"
@@ -6963,6 +7975,18 @@
         ],
         "plural": false
     },
+    "Filter incoming mail for spam": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Find out why on the list's site and ask for removal.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Find time": {
         "panels": [
             "admin",
@@ -7076,6 +8100,12 @@
         ],
         "plural": false
     },
+    "First day": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "First seen": {
         "panels": [
             "admin",
@@ -7084,6 +8114,24 @@
         "plural": false
     },
     "First steps": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Fix it at the DNS host that serves :name.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Fix it with the server provider: only they can set the reverse DNS of :address.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Fix what is marked above first.": {
         "panels": [
             "admin"
         ],
@@ -7182,9 +8230,76 @@
         ],
         "plural": false
     },
+    "For example a panel rollback turns it off. Turn it on again on the Mail page, or keep it off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "For rotation: give the new token to the program, then delete the old one. Both work until then.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Forward to": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Forwarders": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Forwarders (:count)": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Forwarding": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Forwarding and auto-reply": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Forwards of this account go to addresses in this domain: :addresses. Remove them first: with mail on here they would need mailboxes.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Forwards to :count address|Forwards to :count addresses": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    "Found": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Found: :value": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -7197,7 +8312,8 @@
     },
     "From": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -7205,6 +8321,24 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "From :min to :max MB.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "From :min to :max, one decimal, above the Junk folder score. Refused mail is never delivered or forwarded; its sender is told.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "From :min to :max, one decimal. A lower score catches more spam, and more wanted mail by mistake.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -7416,6 +8550,34 @@
         ],
         "plural": false
     },
+    "Headers of :id": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Held": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Held at its limit now": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Held at its limit of :limit messages an hour": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Held items": {
         "panels": [
             "admin"
@@ -7577,6 +8739,20 @@
         ],
         "plural": false
     },
+    "How much each account sent in the last hour is not known right now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "How much this account sent in the last hour is not known right now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "How often": {
         "panels": [
             "customer"
@@ -7604,6 +8780,12 @@
     "ID": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "IMAP port": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -7656,6 +8838,19 @@
         "plural": false
     },
     "Id": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Identity": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "If :domain already has an SPF record, add :mechanism to that record before its last part instead of adding a second record; otherwise add the value shown.": {
         "panels": [
             "admin",
             "customer"
@@ -7784,6 +8979,7 @@
     },
     "In progress": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -7823,6 +9019,18 @@
         ],
         "plural": false
     },
+    "Incoming mail is refused for a second or two and its senders retry it; mail apps sending at that moment have to reconnect.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Incoming server": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Initializing": {
         "panels": [
             "admin",
@@ -7838,6 +9046,13 @@
         "plural": false
     },
     "Install OS updates": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Install it again as root with :command, or turn mail off on the Settings page: that stops the mail servers and closes their ports.": {
         "panels": [
             "admin",
             "customer"
@@ -7890,6 +9105,13 @@
         ],
         "plural": false
     },
+    "Installing mail…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Installing updates": {
         "panels": [
             "admin"
@@ -7935,6 +9157,13 @@
         ],
         "plural": false
     },
+    "Into the original folders": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Invalid PHP version.": {
         "panels": [
             "admin",
@@ -7948,10 +9177,46 @@
         ],
         "plural": false
     },
+    "It also clears the catch-all of one of your other domains, which delivers to a mailbox at :domain.|It also clears the catch-alls of :count of your other domains, which deliver to mailboxes at :domain.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": true
+    },
+    "It also deletes its forwarder.|It also deletes its :count forwarders.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": true
+    },
+    "It also removes :count address at :domain from the forwarding of your other domains.|It also removes :count addresses at :domain from the forwarding of your other domains.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": true
+    },
     "It has expired, was already used or was replaced by a newer one. Ask for a new message in your profile on the panel.": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "It holds :used now. From :min to :max MB, the account's disk limit.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "It is shown only now: copy it before you close this.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "It is shown only now: copy it to the mailbox owner before you close this.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -7965,6 +9230,20 @@
     "It skips packages whose repository publishes no advisories, e.g. PHP.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "It still has forwarders: delete them first.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "It still has mailboxes: delete them first.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -8012,7 +9291,35 @@
         ],
         "plural": false
     },
+    "Its hostname record and the reverse (PTR) record of its address are missing or wrong: other servers may refuse its mail. See the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Its hostname record is missing or wrong: other servers may refuse its mail. See the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Its mail domain :domain is also on account :holder: remove it from one of the two accounts.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Its only backups were kept on the lost server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Its saved mail state on the server cannot be used. The panel sends it again, at most once an hour; if this stays, check the agent log.": {
         "panels": [
             "admin",
             "customer"
@@ -8073,10 +9380,42 @@
         ],
         "plural": false
     },
+    "Junk folder from score": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Just submitted": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Keep (rotated files)": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Keep a copy in the mailbox, or name at least one address to forward to.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Keep a copy in this mailbox": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Keep it off": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8182,6 +9521,13 @@
         ],
         "plural": false
     },
+    "Large mail queue": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Largest database": {
         "panels": [
             "customer"
@@ -8225,6 +9571,25 @@
         ],
         "plural": false
     },
+    "Last checked :time": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Last checked :time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Last day": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Last delivery failed: :error": {
         "panels": [
             "admin"
@@ -8240,6 +9605,13 @@
     "Last good bundle": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Last message counted at :time.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -8266,6 +9638,12 @@
     "Last restart failed": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Last restore: :details": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -8336,10 +9714,28 @@
         ],
         "plural": false
     },
+    "Leave empty to have one made; it is shown once.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Leave empty to keep the current key": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Leave empty to keep the current password.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Leave empty to keep the stored password.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8374,6 +9770,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Left out: webmail is off on this server, so nothing listens on this port.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8426,6 +9828,18 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Listed": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Listed on :listed of :total lists": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8747,10 +10161,504 @@
         ],
         "plural": false
     },
+    "Made when mail is turned on.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail DNS records": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail DNS records of a domain wrong": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail activity": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail adds mailboxes for your customers' site domains, signs their sites' mail with each domain's own key (DKIM), limits how much each account sends and opens the mail ports with login protection.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail app settings": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail apps and webmail lose their connection for a moment and reconnect; mail for the mailboxes waits in the queue until it is back.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail apps signed in with the old password stop working until they get the new one. The new password is shown once.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail backup password (restic)": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail backups need at least one mailbox.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail backups removed": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail being received or sent at that moment is cut off, and the other server or mail app sends it again. Queued mail stays.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Mail delivery to other servers (port :port)": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Mail domains": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail for :domain is handled today by :hosts and :count more.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    "Mail for :domain is handled today by :hosts.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail for :names goes to this mailbox. Change those first.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail for it may still be handled by the server its own address points to.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail for this site": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail forwarded to addresses elsewhere counts against your account's sending limit.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail from this server may be refused. Find out why on the list's site and ask for removal.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is already on for this domain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is already on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is being set up. This item is settled once mail is on.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail is healthy": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail is held after a server recovery and has to be settled first.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail is merged, never overwritten.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is no longer available for your account. Reload the page to see the menu as it is now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not available on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not installed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not on for this domain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not on for your account right now, so there is nothing to apply.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not on yet, or its settings are not saved on the server. Save the mail settings, then try again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is not on. Its settings are sent when you turn it on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is off for :account": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is off for :domain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is off for these accounts because their system user is missing: :accounts.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail is off on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is on for :domain. Applying it takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is on for :domain: deleting the site also deletes its :count mailboxes and all their mail: :addresses and :more more.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is on for :domain: deleting the site also deletes its mailbox :addresses and all its mail.|Mail is on for :domain: deleting the site also deletes its :count mailboxes and all their mail: :addresses.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": true
+    },
+    "Mail is on for :domain: deleting the site turns it off.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is on hold after a server recovery. Changes are applied once it is released.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is turned off on this server, so there is nothing to restore it into.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail is turned off on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail marked as spam is never forwarded to addresses elsewhere. Unless it is also delivered to a mailbox here, where it goes to the Junk folder, it is lost.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail off": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail on": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail per hour": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail restore finished": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail sent by websites is counted a few seconds late, so a burst can pass the account's limit by a small amount.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail sent in the last hour": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail server": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail servers check these before they accept mail from this one. The address and reverse DNS records are set at the DNS host and the server provider.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail servers refuse or junk mail from an address on a DNS blocklist. The server's address is checked every hour.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail settings": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail stays as this server has it, normally off. The mail domains and mailboxes are kept, and the Mail page shows mail as off.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail stops for every account on this server: nothing is received, sent or read until it is turned on again. Mailboxes, their mail and these settings stay.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail the server cannot tie to an account is deleted by selecting messages or with Delete all.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail the server cannot tie to one account, among them mail waiting for delivery to a mailbox here.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail to an address at this domain that is neither a mailbox nor a forwarder goes to this mailbox. With none, it is refused.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail to it may go elsewhere, or its mail may not be signed. Open the Mail page to see which record is wrong.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail to postmaster, abuse and root of this server goes to this address.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mail to this address is no longer accepted. Mail already forwarded stays where it went.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail to this domain is no longer received on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail to unknown addresses at :domain now goes to :address. Applying it takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mail waiting to be delivered. The messages are read from the mail server only when you press Read the queue or Read again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mailbox": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mailbox owners read mail in a browser at :url.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mailboxes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mailboxes (:count of :max)": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mailboxes in use across all your domains: :count of :max.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Mailboxes on the accounts' own domains and the mail they send.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Mailboxes per account. 0 means the plan offers no mail.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -8808,6 +10716,20 @@
         "plural": false
     },
     "Managed Challenge": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Managed by Mail": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Managed by Webmail": {
         "panels": [
             "admin",
             "customer"
@@ -9047,9 +10969,35 @@
         ],
         "plural": false
     },
+    "Message size limit (MB)": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Messages": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Messages carry no link to the panel until it has an address.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Messages each account may send an hour, so one hacked site cannot get the server's address blocklisted. 0 means it cannot send.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Messages from the backup are added beside what the mailbox holds now. Nothing is removed.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -9057,6 +11005,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Messages per hour for each mailbox": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -9095,6 +11049,13 @@
         "plural": false
     },
     "Minutes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Missing": {
         "panels": [
             "admin",
             "customer"
@@ -9183,6 +11144,13 @@
         ],
         "plural": false
     },
+    "Most mail waiting": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Most recent": {
         "panels": [
             "customer"
@@ -9235,6 +11203,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Must be fixed": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -9421,6 +11395,12 @@
         ],
         "plural": false
     },
+    "New forwarder": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "New key trusted — testing the connection…": {
         "panels": [
             "customer"
@@ -9433,9 +11413,21 @@
         ],
         "plural": false
     },
+    "New mailbox": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "New password": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "New password for :address made. Applying it takes a moment.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -9573,6 +11565,13 @@
         ],
         "plural": true
     },
+    "No": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No .user.ini": {
         "panels": [
             "admin",
@@ -9630,6 +11629,13 @@
         ],
         "plural": false
     },
+    "No MX record was found for :domain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No access granted yet": {
         "panels": [
             "customer"
@@ -9643,6 +11649,13 @@
         "plural": false
     },
     "No account is waiting to be rebuilt.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No account sent anything in this range.": {
         "panels": [
             "admin",
             "customer"
@@ -9684,6 +11697,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "No answer": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -9729,6 +11748,13 @@
     "No calls yet.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "No catch-all for :domain. Applying it takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -9807,6 +11833,13 @@
         ],
         "plural": false
     },
+    "No forwarders yet": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No keys yet. Add a public key to log in without a password.": {
         "panels": [
             "customer"
@@ -9845,6 +11878,33 @@
         ],
         "plural": false
     },
+    "No mail backups": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "No mail has been counted since :time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No mailbox sent anything in this range.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No mailboxes yet": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No matched strings were recorded.": {
         "panels": [
             "admin",
@@ -9876,6 +11936,13 @@
     "No memory limit": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "No message matches these filters.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -9930,12 +11997,24 @@
         ],
         "plural": false
     },
+    "No recent answer": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "No recovery bundle for :count hour|No recovery bundle for :count hours": {
         "panels": [
             "admin",
             "customer"
         ],
         "plural": true
+    },
+    "No reply goes to mailing lists, to automatic mail or to the same sender twice in a day.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
     },
     "No result after a minute. Check that :unit is running.": {
         "panels": [
@@ -10074,14 +12153,14 @@
         ],
         "plural": false
     },
-    "No sites or databases": {
+    "No sites yet": {
         "panels": [
             "admin",
             "customer"
         ],
         "plural": false
     },
-    "No sites yet": {
+    "No sites, databases or mail": {
         "panels": [
             "admin",
             "customer"
@@ -10150,6 +12229,12 @@
         ],
         "plural": false
     },
+    "Not answering": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Not applied: a jail with this name is set outside the panel": {
         "panels": [
             "admin",
@@ -10204,9 +12289,29 @@
         ],
         "plural": false
     },
-    "Not checked yet": {
+    "Not checked": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Not checked for updates yet.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Not checked yet": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Not checked yet.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -10243,12 +12348,50 @@
         ],
         "plural": false
     },
+    "Not in the backup: :list.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Not installed": {
         "panels": [
             "admin",
             "customer"
         ],
         "plural": false
+    },
+    "Not known": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Not known right now.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Not listed": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Not listed on :clean of :total lists; :unknown did not answer": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Not listed on the :count list asked|Not listed on any of the :count lists asked": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
     },
     "Not loaded": {
         "panels": [
@@ -10438,6 +12581,12 @@
         ],
         "plural": false
     },
+    "Nothing stands in the way.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Nothing to add: the records already exist.": {
         "panels": [
             "admin",
@@ -10479,6 +12628,13 @@
     "Nothing to restore from, there is no backup of them: :items.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Nothing was sent in this range.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -10673,6 +12829,13 @@
         ],
         "plural": false
     },
+    "On hold": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "On hold until the data is restored": {
         "panels": [
             "customer"
@@ -10720,9 +12883,28 @@
         ],
         "plural": false
     },
+    "Once mail is on here, messages that sites on this server send to addresses at :domain, such as contact forms, order and password e-mails, are delivered to mailboxes here instead.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "One IP address or CIDR per line. These are never banned. Loopback is always ignored.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "One address per line, at most :max. An address at one of your own mail domains must be one of your mailboxes.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "One address per line, at most :max. Leave empty to forward nothing.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -10742,6 +12924,34 @@
     },
     "One has expired": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "One of its mail domains is also on another account: remove it from one of the two accounts.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "One of its mail domains is the server's own hostname: remove that domain from the account.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "One of the mail domains is already used by another account on the server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "One of the mail domains is the server's own name, so it cannot have mailboxes.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -10822,6 +13032,20 @@
         ],
         "plural": false
     },
+    "Only an administrator can change the mail queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Only an administrator can change the mail server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Only an administrator can manage server (root) cron jobs.": {
         "panels": [
             "admin",
@@ -10830,6 +13054,13 @@
         "plural": false
     },
     "Only an administrator can restore an account.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Only an administrator can see the mail queue.": {
         "panels": [
             "admin",
             "customer"
@@ -10882,6 +13113,13 @@
         ],
         "plural": false
     },
+    "Only the headers are shown; the message itself is never read.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Only the options set from this page, as :file lines; everything else keeps the server default. Empty = nothing is set.": {
         "panels": [
             "admin",
@@ -10900,6 +13138,18 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Open After recovery": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Open DNS": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -10922,6 +13172,12 @@
         "plural": false
     },
     "Open SSH and SFTP sessions stay connected. The configuration is tested first; a broken one is not restarted.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Open Server settings": {
         "panels": [
             "admin"
         ],
@@ -11027,6 +13283,12 @@
         ],
         "plural": false
     },
+    "Open webmail": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Open your profile": {
         "panels": [
             "admin",
@@ -11053,6 +13315,12 @@
         ],
         "plural": false
     },
+    "Optional, for example when port 25 is blocked.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Optional.": {
         "panels": [
             "admin",
@@ -11063,6 +13331,12 @@
     "Optional. A folder inside the bucket.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Optional. Days are this server's calendar days.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -11078,6 +13352,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Optional: send all outgoing mail through this server, for example when port 25 is blocked.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -11159,8 +13439,27 @@
         ],
         "plural": false
     },
+    "Outgoing connections to port 25 fail: mail to other servers may not leave. A relay host can send it instead.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Outgoing mail": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Outgoing server (SMTP)": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Overview": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -11338,6 +13637,25 @@
         ],
         "plural": false
     },
+    "POP3 port": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "PTR of :address: ask the server provider to set it to :value.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Package missing": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Packets matched": {
         "panels": [
             "admin",
@@ -11454,6 +13772,13 @@
     "Panel version": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Part of an address, such as a domain": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -11651,9 +13976,22 @@
         ],
         "plural": false
     },
+    "Port 465 uses TLS from the start (implicit TLS); any other port uses STARTTLS.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Port :port": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Port :port closes. Address books and webmail settings stay on this server for the next time webmail is turned on.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -11667,6 +14005,32 @@
     "Port :port is in use by another program on the server. Contact support.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Port :port is in use by another program or set aside for one, so webmail cannot use it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Port :port is open to everyone. Turn webmail off on the Mail page, or turn it on there to use it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Port :port opens to everyone. Webmail then updates itself every night, whatever the panel's own update setting is. Address books and webmail settings are in no backup.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Port :port works too.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -11692,7 +14056,53 @@
         ],
         "plural": false
     },
+    "Postfix did not carry out the change. Check that it is running, then try again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Postfix is trying to deliver the whole queue now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Postfix on this server was changed by hand. Turning mail on replaces these files and keeps a copy of each: :files": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Postfix on this server was changed by hand: turning mail on replaces its configuration and keeps a copy.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Postfix tries every message in the queue again at once, also those it would wait for. The count is as last listed; the queue may have changed since.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Postmaster address": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Preload": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Press Read again to see the queue as it is now.": {
         "panels": [
             "admin",
             "customer"
@@ -11882,6 +14292,20 @@
         ],
         "plural": false
     },
+    "Queue": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Queue: :count message (:deferred waiting to retry)|Queue: :count messages (:deferred waiting to retry)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     "Queued": {
         "panels": [
             "customer"
@@ -11896,6 +14320,13 @@
         "plural": false
     },
     "RSA keys must be at most :bits bits.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Range": {
         "panels": [
             "admin",
             "customer"
@@ -11921,6 +14352,13 @@
         ],
         "plural": false
     },
+    "Read again": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Read from": {
         "panels": [
             "admin",
@@ -11935,16 +14373,23 @@
         ],
         "plural": false
     },
-    "Read plans, accounts, sites, usage and tasks.": {
-        "panels": [
-            "admin"
-        ],
-        "plural": false
-    },
     "Read the agent's log": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Read the queue": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Read the server and its addresses, plans, accounts, sites, mail domains, mailboxes, forwarders, usage and tasks.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12018,6 +14463,26 @@
         ],
         "plural": false
     },
+    "Received": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Received, 24 h": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Receiving servers refuse these messages or do not answer. See why each waits in the Queue section of the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Recent activity": {
         "panels": [
             "customer"
@@ -12064,6 +14529,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Record": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12170,10 +14641,29 @@
         ],
         "plural": false
     },
+    "Refuse from score": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Refuse one more port (here :service, :port):": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Refused by a limit": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Refused by a limit, 24 h": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12195,6 +14685,30 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Relay host": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Relay login": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Relay password": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Relay port": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12330,10 +14844,22 @@
         ],
         "plural": false
     },
+    "Remove mail backups": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Remove the Cloudflare credentials?": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Remove the mail server?": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12376,8 +14902,27 @@
         ],
         "plural": false
     },
+    "Removes the panel's mail package; Postfix, Dovecot and the stored mail stay on the server.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Removes this user's access to this database.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Removing the mail server. This takes a moment; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Removing the mail server…": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -12419,6 +14964,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Reputation": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12489,6 +15040,20 @@
         "plural": false
     },
     "Reset PHP-FPM pool settings?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Reset password": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Reset the password of :address?": {
         "panels": [
             "admin",
             "customer"
@@ -12801,7 +15366,7 @@
         ],
         "plural": false
     },
-    "Restore each account's sites and databases from its backups, then release it. Until then its cron jobs, background processes and backups do not run.": {
+    "Restore each account's sites, databases and mail from its backups, then release it. Until then its cron jobs, background processes and backups do not run.": {
         "panels": [
             "admin"
         ],
@@ -12859,8 +15424,16 @@
         ],
         "plural": false
     },
+    "Restore mail from a backup": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Restore started": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -12907,6 +15480,7 @@
     },
     "Restore to": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -13000,6 +15574,13 @@
         ],
         "plural": false
     },
+    "Restoring the same backup this way twice adds its messages twice.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Restoring…": {
         "panels": [
             "admin",
@@ -13020,6 +15601,13 @@
         "plural": false
     },
     "Retry": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Retry all now": {
         "panels": [
             "admin",
             "customer"
@@ -13056,9 +15644,37 @@
         ],
         "plural": false
     },
+    "Retry selected": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Retry suspension": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Retrying the mail queue…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Retrying the selected messages. This takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Retrying the whole queue. This takes a moment.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13102,6 +15718,13 @@
         "plural": false
     },
     "Rewrites the vhost, PHP pool and unit of every active site, and the units of customer cron jobs.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Right after turning it on, create a mailbox here for every address at :domain that is in use, or leave mail off for this domain.": {
         "panels": [
             "admin",
             "customer"
@@ -13173,6 +15796,12 @@
         "plural": false
     },
     "Rotation settings": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Roundcube :version": {
         "panels": [
             "admin"
         ],
@@ -13394,6 +16023,12 @@
         ],
         "plural": false
     },
+    "SMTP port": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "SSH command": {
         "panels": [
             "customer"
@@ -13484,6 +16119,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Save limit": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -13601,6 +16242,19 @@
         ],
         "plural": false
     },
+    "Saving the mail settings. Applying them takes a moment; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Saving the mail settings…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Saving the php.ini…": {
         "panels": [
             "admin",
@@ -13704,6 +16358,12 @@
         "plural": false
     },
     "Schedule one for each site and database": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Schedule one for each site and database, and for mail": {
         "panels": [
             "customer"
         ],
@@ -13853,7 +16513,22 @@
     },
     "Select": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Select at least one message.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Select at most :max messages at once.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13863,7 +16538,7 @@
         ],
         "plural": false
     },
-    "Selected accounts with sites or databases not restored: :count.": {
+    "Selected accounts with sites, databases or mail not restored: :count.": {
         "panels": [
             "admin"
         ],
@@ -13901,6 +16576,12 @@
         ],
         "plural": false
     },
+    "Send an auto-reply": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Send confirmation link": {
         "panels": [
             "admin",
@@ -13915,9 +16596,62 @@
         ],
         "plural": false
     },
+    "Send over IPv6 too": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Send through": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Send through another mail server (a relay)": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Sender contains": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sending": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sending limit reached": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sending limits": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sending limits are not counted for a moment; mail sent meanwhile is accepted.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Sending limits are not enforced right now because the sending limits service is not running.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13933,11 +16667,31 @@
         ],
         "plural": false
     },
+    "Sent": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sent in the last hour: :sent of :limit": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Sent to :count recipient|Sent to :count recipients": {
         "panels": [
             "admin"
         ],
         "plural": true
+    },
+    "Sent, 24 h": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
     },
     "Server": {
         "panels": [
@@ -13959,6 +16713,13 @@
         "plural": false
     },
     "Server address missing": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Server address on a mail blocklist": {
         "panels": [
             "admin",
             "customer"
@@ -13992,6 +16753,13 @@
         ],
         "plural": false
     },
+    "Server mail DNS records wrong": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Server mode": {
         "panels": [
             "customer"
@@ -14005,6 +16773,12 @@
         "plural": false
     },
     "Server public IPv6 for DNS records": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Server records": {
         "panels": [
             "admin"
         ],
@@ -14027,6 +16801,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Servers sending to these mailboxes cannot connect: they keep trying for a few days, by their own rules, then return the mail to its senders.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -14068,6 +16848,13 @@
     "Services": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Services unknown": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -14132,6 +16919,18 @@
         ],
         "plural": false
     },
+    "Set up :address in a mail app": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Set up a mail app": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Set up and save the email settings before opening them to customers.": {
         "panels": [
             "admin",
@@ -14146,6 +16945,12 @@
         "plural": false
     },
     "Set up email": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Set up mail": {
         "panels": [
             "admin"
         ],
@@ -14189,10 +16994,41 @@
         ],
         "plural": false
     },
+    "Setting up mail failed: :error": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Setting up mail. Installing and turning it on take a few minutes; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Setting up mail. This item is settled once mail is on.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Setting up the mail of :count account.|Setting up the mail of :count accounts.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     "Settings": {
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Settings can be changed later on this page.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -14205,6 +17041,13 @@
     "Setup checklist": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Several of its mail DNS records are missing or wrong: other servers may refuse its mail. See the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -14344,6 +17187,12 @@
         ],
         "plural": false
     },
+    "Sign-in protection for mail is not active because Fail2ban is not installed; after installing it, save these settings again to add it.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Simultaneous MariaDB connections each database user may hold, so one site cannot lock the shared server.": {
         "panels": [
             "admin"
@@ -14422,6 +17271,13 @@
         ],
         "plural": false
     },
+    "Sites (not from a mailbox)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Sites and storage": {
         "panels": [
             "admin"
@@ -14439,6 +17295,12 @@
             "admin"
         ],
         "plural": false
+    },
+    "Sites of :count account can no longer send mail.|Sites of :count accounts can no longer send mail.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
     },
     "Sites served through Apache fail for a few seconds. The configuration is tested first; a broken one is not restarted.": {
         "panels": [
@@ -14488,6 +17350,25 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Size limit (MB)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Size limit of :address": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Size limit of :address saved. Applying it takes a moment.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -14554,6 +17435,12 @@
         ],
         "plural": false
     },
+    "Some domains are signed with the server's own key until the next mail change is applied.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Some settings from the lost server are still waiting on the After recovery page.": {
         "panels": [
             "admin",
@@ -14579,6 +17466,31 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Spam": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Spam filtering": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Spam filtering is off: these scores are not used until it is on again.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Spam, 24 h": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -14675,13 +17587,21 @@
     },
     "State": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
     "State in the last sampled minute · :age": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Statistics": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -14774,6 +17694,12 @@
         ],
         "plural": false
     },
+    "Stop mail on the lost server if it still runs, and point the DNS records of this server's hostname at this server.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Stop making bundles": {
         "panels": [
             "admin"
@@ -14863,6 +17789,12 @@
         ],
         "plural": false
     },
+    "Subject": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Succeeded": {
         "panels": [
             "admin",
@@ -14903,7 +17835,7 @@
         ],
         "plural": false
     },
-    "Suggested for a memory limit of :memory MB and an assumed :worker MB per PHP worker, as no running worker could be measured. PHP versions in use: :versions. Press Save to apply.": {
+    "Suggested for a memory limit of :memory MB and an assumed :worker MB per PHP worker, as no running worker had grown large enough to show the code's size. PHP versions in use: :versions. Press Save to apply.": {
         "panels": [
             "admin",
             "customer"
@@ -14917,7 +17849,7 @@
         ],
         "plural": false
     },
-    "Suggested for this server's :memory MB of memory, shared by the accounts without a memory limit (accounts sharing it: :accounts), and an assumed :worker MB per PHP worker, as no running worker could be measured. PHP versions in use: :versions. Press Save to apply.": {
+    "Suggested for this server's :memory MB of memory, shared by the accounts without a memory limit (accounts sharing it: :accounts), and an assumed :worker MB per PHP worker, as no running worker had grown large enough to show the code's size. PHP versions in use: :versions. Press Save to apply.": {
         "panels": [
             "admin",
             "customer"
@@ -14931,7 +17863,7 @@
         ],
         "plural": false
     },
-    "Suggested for this server's memory, shared with other accounts, and an assumed :worker MB per PHP worker, as no running worker could be measured. PHP versions in use: :versions. Press Save to apply.": {
+    "Suggested for this server's memory, shared with other accounts, and an assumed :worker MB per PHP worker, as no running worker had grown large enough to show the code's size. PHP versions in use: :versions. Press Save to apply.": {
         "panels": [
             "admin",
             "customer"
@@ -14951,6 +17883,19 @@
         "plural": false
     },
     "Suspend for abuse": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Suspended: its forwarders take no mail": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Suspended: its mailboxes cannot sign in": {
         "panels": [
             "admin"
         ],
@@ -15241,6 +18186,12 @@
         ],
         "plural": false
     },
+    "Text": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "That DNS record does not exist in this zone.": {
         "panels": [
             "admin",
@@ -15290,6 +18241,13 @@
         ],
         "plural": false
     },
+    "That is not a backup of this account's mail.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "That is not a backup of this database.": {
         "panels": [
             "admin",
@@ -15305,6 +18263,13 @@
         "plural": false
     },
     "That jail no longer exists.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "That mailbox is not one of this account's.": {
         "panels": [
             "admin",
             "customer"
@@ -15377,6 +18342,13 @@
         ],
         "plural": false
     },
+    "The DKIM record of its hostname is missing or wrong: mail signed with the server's own key may be taken for spam. See the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The FTP account does not exist.": {
         "panels": [
             "admin",
@@ -15398,9 +18370,23 @@
         ],
         "plural": false
     },
+    "The Junk folder score must be a number from :min to :max with at most one decimal.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The Linux user the sites run as, and the plan that sets its limits.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The MX record of :domain already names this server, so its mail arrives here.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -15412,6 +18398,20 @@
         "plural": false
     },
     "The MariaDB settings must be at most :size.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The SPF record of its hostname is missing or wrong: mail it forwards and its bounces may be refused or taken for spam. See the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The SPF value shown is the domain's current SPF record with this server added: replace the current record with it, never add a second one.": {
         "panels": [
             "admin",
             "customer"
@@ -15587,6 +18587,48 @@
         ],
         "plural": false
     },
+    "The account's mail folder on the server is not in the expected state.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The account's plan includes no mailboxes, so mail cannot be turned on for its domains.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The address :address already exists.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The address :address is a forwarder.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The address :address is a mailbox.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The address cannot contain spaces or any of :chars": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The address is applied. Open the panel at :url.": {
         "panels": [
             "admin"
@@ -15740,6 +18782,13 @@
         ],
         "plural": false
     },
+    "The catch-all must be a mailbox of this account.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The certificate for :domain expires on :date": {
         "panels": [
             "admin",
@@ -15767,6 +18816,34 @@
         ],
         "plural": false
     },
+    "The change could not be made. Try again in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The change could not be queued. Try again in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The change could not be sent to the server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The change is saved, but it could not be sent to the mail server yet; it goes out with the account's next mail change.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The channel could not be reached; showing what was known before.": {
         "panels": [
             "admin",
@@ -15774,7 +18851,33 @@
         ],
         "plural": false
     },
+    "The check cannot run right now. Try again later.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The check could not be queued. Try again in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The check did not answer. Try again.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The chosen backup is removed; files only it held are freed. The other backups stay.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The chosen backup is removed; messages only it held are freed. The other backups stay.": {
         "panels": [
             "customer"
         ],
@@ -16051,6 +19154,13 @@
         ],
         "plural": false
     },
+    "The disk is full: new mail is waiting": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The disk that holds it has no room to grow it: add disk space first": {
         "panels": [
             "admin",
@@ -16226,6 +19336,12 @@
         ],
         "plural": false
     },
+    "The first check runs within the hour after mail is turned on.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The first steps on a new install. Rows tick themselves; the list goes away when all are done.": {
         "panels": [
             "admin"
@@ -16306,6 +19422,40 @@
         ],
         "plural": false
     },
+    "The forwarder :address already exists.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The forwarder does not exist.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The headers are cut at 16 KiB.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The hostname does not resolve straight to this server, for example because it is proxied through Cloudflare.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The hostname is :hostname.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The hour must be between :min and :max.": {
         "panels": [
             "admin",
@@ -16361,6 +19511,12 @@
         ],
         "plural": true
     },
+    "The last answer is older than :hours hours (:time), so the address may or may not be listed now.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The last attempt failed; please wait :count minute before retrying.|The last attempt failed; please wait :count minutes before retrying.": {
         "panels": [
             "admin",
@@ -16375,9 +19531,42 @@
         ],
         "plural": false
     },
+    "The last backup of your mail failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last check did not look this record up; your DNS host can show whether it is there.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The last check failed: :error": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The last check for updates could not reach the repositories.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The last check is less than a minute old: these are its results.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last day of the auto-reply cannot be before its first day.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -16390,6 +19579,13 @@
     },
     "The last key change was not applied: a key you added may not work yet and a key you removed may still work.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last mail change failed: :error": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -16435,6 +19631,33 @@
         ],
         "plural": false
     },
+    "The last update of webmail failed:": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The last-hour counts have not been read from the mail server yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last-hour counts were read from the mail server at :time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The limit must be between :min and :max messages an hour.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The link works for :count hour.|The link works for :count hours.": {
         "panels": [
             "admin",
@@ -16445,6 +19668,13 @@
     "The list below is from the last successful check, :age.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The list shows the newest :max of the selected messages; the queue holds :total.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -16520,6 +19750,33 @@
         ],
         "plural": false
     },
+    "The login can be at most :max bytes long.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The login cannot contain a colon.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The login cannot contain spaces or any of :chars": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The look-up failed, timed out or got an answer that is not a listing; some lists refuse look-ups sent through public DNS resolvers.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The lost server took updates from the :channel channel. Choose the channel on the Panel updates page if you want the same.": {
         "panels": [
             "admin"
@@ -16529,6 +19786,13 @@
     "The lost server was still creating this account. The rebuild creates it here with its saved settings.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The lost server's DKIM keys in the loaded bundle could not be put back safely, so mail was not set up.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -16580,7 +19844,177 @@
         ],
         "plural": false
     },
+    "The mail DNS records of :domain need fixing": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail DNS records of the server :hostname need fixing": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail backups on this server are being deleted.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail domain :domain is on two accounts, :first and :second: remove it from one of them.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mail ports close and mail is no longer received or sent; mailboxes, their mail and the settings stay.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mail ports close, mail is no longer received or sent, and webmail is turned off; mailboxes, their mail and the settings stay.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mail queue could not be read right now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail queue could not be read: Postfix may not be running. Restart it above, then refresh.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail queue is empty.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail server has no saved mail state of this account, so it cannot tell its messages apart.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail server is not installed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail server of this panel release is no longer in the repository. Update the panel first, then set up mail.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail server package :package was removed while mail was on, so mail cannot be changed here.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mail settings saved on the lost server cannot be used here: :reason": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mail statistics are out of date: they were last read from the mail server at :time.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mail statistics have not been read from the mail server in the last hour.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mail tables cannot be built: :code": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mailbox and all its mail are deleted.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mailbox and all its mail are deleted; this cannot be undone here. The account's mail backups keep what they hold until they expire: to get the mail back, make the mailbox again with the same address and restore it from them.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mailbox and all its mail are deleted; this cannot be undone. The account has no mail backups, so the mail cannot be got back.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The mailbox changed meanwhile.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mailbox does not exist.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mailbox size can be at most :max MB, the account's disk limit.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mailbox size must be at least 1 MB.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The mailbox's password": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The memory override must be 0 or at least :min.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The message size must be between :min and :max MB.": {
         "panels": [
             "admin",
             "customer"
@@ -16655,6 +20089,13 @@
         ],
         "plural": false
     },
+    "The new password does not meet the password rule.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The order was refused: :reason": {
         "panels": [
             "admin"
@@ -16668,6 +20109,13 @@
         "plural": false
     },
     "The output is incomplete (cut off).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The package repository the mail server needs is missing on the server.": {
         "panels": [
             "admin",
             "customer"
@@ -16768,6 +20216,19 @@
         ],
         "plural": false
     },
+    "The panel certificate is self-signed or not for the hostname: mail apps will warn.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel could not see where mail for :domain goes now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The panel goes into maintenance for a few minutes while it upgrades. A snapshot is taken first, and a failed upgrade is rolled back automatically.": {
         "panels": [
             "admin"
@@ -16775,6 +20236,24 @@
         "plural": false
     },
     "The panel has a trusted certificate for :domain.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel has no reading of webmail on the server since the last change. Press Refresh, or wait for the next check within 15 minutes.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel has no recent reading of the mail server, so accounts it left out are not known.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The panel has no recent reading of webmail on the server.": {
         "panels": [
             "admin"
         ],
@@ -16795,6 +20274,13 @@
         "plural": false
     },
     "The panel is being upgraded": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The panel is looking up where mail for :domain goes now.": {
         "panels": [
             "admin",
             "customer"
@@ -16949,6 +20435,13 @@
         ],
         "plural": false
     },
+    "The panel's web server configuration :file has no line :line in its :block block. Add it after the server on port :port, then try again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The panel's web server, PHP and application logs, and the system journal.": {
         "panels": [
             "admin",
@@ -16956,7 +20449,35 @@
         ],
         "plural": false
     },
+    "The part before the @, for example :example.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The password can be at most 255 characters.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The password can be at most :max bytes long.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The password cannot contain spaces or control characters.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The password of this account's mail backups is missing.": {
         "panels": [
             "admin",
             "customer"
@@ -17024,6 +20545,13 @@
         ],
         "plural": false
     },
+    "The port must be between :min and :max.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The pre-upgrade snapshot failed. Nothing was migrated and the database is unchanged. Fix the cause and run :command on the server.": {
         "panels": [
             "admin",
@@ -17060,6 +20588,20 @@
         "plural": false
     },
     "The process is switched off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The queue is too large to read whole; the counts cover the part that was read.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The queue was too large to read whole, so some of the account's messages may be left. Delete again.": {
         "panels": [
             "admin",
             "customer"
@@ -17117,6 +20659,20 @@
         "plural": false
     },
     "The recovery step failed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The refusal score must be a number from :min to :max with at most one decimal.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The refusal score must be above the Junk folder score.": {
         "panels": [
             "admin",
             "customer"
@@ -17184,6 +20740,13 @@
         ],
         "plural": false
     },
+    "The restore of your mail failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The restore stops within a minute. A job already running finishes first.": {
         "panels": [
             "admin"
@@ -17215,6 +20778,19 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The reverse (PTR) record of its address is missing or wrong: other servers may refuse its mail. Ask your host to set it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The reverse DNS (PTR) of the server's address does not name its hostname: ask the provider to set it.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -17284,6 +20860,18 @@
         ],
         "plural": false
     },
+    "The schedule is removed and the mail backups kept on this server are deleted. This cannot be undone.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The schedule is removed. The backups already at the destination stay there.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The secret key cannot start with a quote character.": {
         "panels": [
             "admin",
@@ -17301,6 +20889,20 @@
     "The selected accounts are released.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The selected messages had already left the queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The sender filter is at most :max characters, with no control characters.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -17418,6 +21020,13 @@
         ],
         "plural": false
     },
+    "The server could not prepare the auto-reply of a mailbox.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The server could not produce the PHP information. Try again later.": {
         "panels": [
             "admin",
@@ -17426,6 +21035,13 @@
         "plural": false
     },
     "The server could not produce the PHP information: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server could not reach the repositories, or its daily update was skipped. Try Update now on the Mail page.": {
         "panels": [
             "admin",
             "customer"
@@ -17443,6 +21059,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The server has less than 2 GB of memory. The mail server may run short of it.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -17466,7 +21088,35 @@
         ],
         "plural": false
     },
+    "The server refused the filter. Check the sender text and try again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server refused the mail settings. Check them and save again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server refused the request because it named more than one kind of selection.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The server refused this: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server refused to delete the whole queue without its confirmation.": {
         "panels": [
             "admin",
             "customer"
@@ -17486,7 +21136,39 @@
         ],
         "plural": false
     },
+    "The server's DNS records have no recent check.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The server's address :address is on the blocklist :list": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server's addresses could not be read, so its address records are not shown. Try again later.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The server's hostname is not a full name like :example.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The server's identity (host key) changed. New key: :key. If you changed or reinstalled the server, use Trust new key.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server's name is not a full domain name, so mail cannot use it.": {
         "panels": [
             "admin",
             "customer"
@@ -17656,6 +21338,13 @@
         ],
         "plural": false
     },
+    "The site must be active to receive mail.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site needs this folder to run. After a restore you would have to install it again.": {
         "panels": [
             "admin",
@@ -17732,19 +21421,19 @@
         ],
         "plural": false
     },
-    "The sites and databases are restored in place over what the rebuild made, each from its newest backup, or the newest one made before the time you choose. The account is not released.": {
-        "panels": [
-            "admin"
-        ],
-        "plural": false
-    },
-    "The sites and databases are restored in place, each from its newest backup, or the newest one made before the time you choose.": {
-        "panels": [
-            "admin"
-        ],
-        "plural": false
-    },
     "The sites' DNS must already point to this server, or the orders fail.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The sites, databases and mail are restored in place over what the rebuild made, each from its newest backup, or the newest one made before the time you choose. The account is not released.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "The sites, databases and mail are restored in place, each from its newest backup, or the newest one made before the time you choose.": {
         "panels": [
             "admin"
         ],
@@ -17791,6 +21480,13 @@
         ],
         "plural": false
     },
+    "The subject must be one line without control characters.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The system cron daemon. Customer cron jobs run from systemd timers and are not affected.": {
         "panels": [
             "admin"
@@ -17806,6 +21502,13 @@
     "The test message was not sent: :error": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The text cannot contain control characters other than line breaks.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -17851,7 +21554,35 @@
         ],
         "plural": false
     },
+    "The webmail in the repositories needs a newer panel. Update the panel first, then turn webmail on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The webmail update failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The webmail update to :version failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The weekday value is not allowed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The whole queue was deleted.": {
         "panels": [
             "admin",
             "customer"
@@ -17944,6 +21675,13 @@
         ],
         "plural": false
     },
+    "These are the backups of the mail backup task. Delete the mail backup task instead.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "These are the modules this account had before per-account modules were introduced. Saving or restoring default makes them per-account.": {
         "panels": [
             "admin",
@@ -17954,6 +21692,13 @@
     "These items stay held and stay on this page until you decide:": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "These mailboxes would forward to each other in a circle: :mailboxes.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -18022,7 +21767,7 @@
         ],
         "plural": false
     },
-    "These sites and databases have not been restored: :items.": {
+    "These sites, databases and mail have not been restored: :items.": {
         "panels": [
             "admin"
         ],
@@ -18038,6 +21783,20 @@
     "These were not built. Create each one here, or remove it.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "They are deleted without a bounce to their senders. This cannot be undone.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "They are deleted without a bounce to their senders. This cannot be undone. The count is as last listed; mail that arrived since is deleted too.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -18074,6 +21833,20 @@
         ],
         "plural": false
     },
+    "This account cannot send mail.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This account does not exist on the server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This account has no active site. A process runs in a site's folder.": {
         "panels": [
             "admin",
@@ -18082,6 +21855,13 @@
         "plural": false
     },
     "This account has no backup to restore from.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This account has no mailbox to restore into.": {
         "panels": [
             "admin",
             "customer"
@@ -18102,6 +21882,27 @@
         "plural": false
     },
     "This account has nothing to restore from its backups.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This account has reached the number of mailboxes its plan allows (:max).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This account has the most forwarders the server allows (:max).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This account has the most mail domains the server allows (:max).": {
         "panels": [
             "admin",
             "customer"
@@ -18167,6 +21968,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "This cannot be applied as saved: :reason": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -18248,6 +22055,13 @@
         "plural": false
     },
     "This domain is reserved for the panel.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This domain is the server's own name, so it cannot have mailboxes.": {
         "panels": [
             "admin",
             "customer"
@@ -18338,6 +22152,13 @@
         "plural": false
     },
     "This is more than :share % of the server memory, which PHP and the web servers share.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This is not a message of the mail queue.": {
         "panels": [
             "admin",
             "customer"
@@ -18442,6 +22263,13 @@
         "plural": false
     },
     "This login name is already taken.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This message is no longer in the queue.": {
         "panels": [
             "admin",
             "customer"
@@ -18585,6 +22413,12 @@
         ],
         "plural": false
     },
+    "This server has no public address of its own (it is behind NAT). Point the hostname at the address the internet reaches it at, and ask the provider for its reverse DNS.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "This server has not been restored from a recovery bundle.": {
         "panels": [
             "admin"
@@ -18658,6 +22492,13 @@
     "This server's addresses": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "This server's agent has no webmail yet. Update the panel first.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -18861,6 +22702,13 @@
         "plural": false
     },
     "Times are seconds or a number with m, h, d or w (e.g. 10m). A ban time of -1 bans for good.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "To": {
         "panels": [
             "admin",
             "customer"
@@ -19085,6 +22933,13 @@
         ],
         "plural": false
     },
+    "Try to deliver the :count message now?|Try to deliver all :count messages now?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     "Turn SFTP/SSH password login off": {
         "panels": [
             "customer"
@@ -19125,8 +22980,89 @@
         ],
         "plural": false
     },
+    "Turn mail off": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail off before removing it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail off for :domain?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail off for domains, delete forwarders, and delete mailboxes and the mail in them. Cannot be undone.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turn mail off for this domain": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail off?": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turn mail on": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail on before webmail.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail on for :domain?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail on for a domain first.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn mail on for sites, create and change mailboxes, their passwords, forwards and auto-replies, forwarders and catch-alls.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turn mail on for this domain": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Turn off": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -19168,7 +23104,87 @@
         ],
         "plural": false
     },
+    "Turn webmail off": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn webmail off?": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turn webmail on?": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turning mail off. This takes a moment; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turning mail off…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turning mail on lets :domain receive mail on this server, in mailboxes and forwarders you add here.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turning mail on. This takes a moment; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turning mail on…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Turning on login protection…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turning webmail off. This takes a moment; this page follows along.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turning webmail off…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Turning webmail on. This takes a few minutes; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Turning webmail on…": {
         "panels": [
             "admin",
             "customer"
@@ -19215,6 +23231,32 @@
         "plural": false
     },
     "Type a username to search": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Type the address exactly as shown.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Type the address to delete it": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Type the server's mail hostname exactly to delete the whole queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Type the server's mail hostname to confirm": {
         "panels": [
             "admin",
             "customer"
@@ -19336,9 +23378,22 @@
         ],
         "plural": false
     },
+    "Unsaved changes": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Unsuspend": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Until its turn comes, an account's sites cannot send mail.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -19393,6 +23448,13 @@
         ],
         "plural": false
     },
+    "Update the panel so that webmail can update itself again.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Update the server agent to manage the firewall.": {
         "panels": [
             "admin",
@@ -19428,6 +23490,12 @@
         ],
         "plural": false
     },
+    "Updated from :from to :to.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Updated since boot: :packages": {
         "panels": [
             "admin"
@@ -19443,6 +23511,19 @@
     },
     "Updating": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Updating webmail. This takes a few minutes; this page follows along.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Updating webmail…": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -19494,7 +23575,34 @@
         ],
         "plural": false
     },
+    "Uploads and site updates fail, and new mail for your mailboxes waits, until you free some space.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Uptime": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Usage": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Usage not read yet": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Usage not read yet. From :min to :max MB, the account's disk limit.": {
         "panels": [
             "admin"
         ],
@@ -19577,6 +23685,13 @@
         ],
         "plural": false
     },
+    "Use an address that is not at the server's own hostname :hostname: mail to it would stay on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Use for A records": {
         "panels": [
             "customer"
@@ -19585,6 +23700,13 @@
     },
     "Use for AAAA records": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Use lower-case letters, digits, dots, hyphens and underscores, starting with a letter or digit, without a dot at the end or two dots in a row.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -19633,6 +23755,13 @@
         ],
         "plural": false
     },
+    "Use these settings to add a mailbox to the mail app on your phone or computer.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "User": {
         "panels": [
             "admin",
@@ -19642,7 +23771,8 @@
     },
     "User name": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -19656,6 +23786,12 @@
     "Users": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "Usually 587 or 465": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19733,6 +23869,12 @@
         ],
         "plural": false
     },
+    "Verify the relay's certificate": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Version": {
         "panels": [
             "admin"
@@ -19801,9 +23943,23 @@
         ],
         "plural": false
     },
+    "Waiting for mail to be turned on": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Waiting for the mail server…": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Waiting for the mailboxes to be set up": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -19856,9 +24012,28 @@
         ],
         "plural": false
     },
+    "Waiting to retry": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Waiting to start": {
         "panels": [
             "customer"
+        ],
+        "plural": false
+    },
+    "Warning": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Warnings do not stop the set-up.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19873,6 +24048,87 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Webmail": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail does not answer on port :port right now.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Webmail has not checked for updates for :count day|Webmail has not checked for updates for :count days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    "Webmail is already on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail is not on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail is running on the server though it is off in the panel": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail is running on the server though it is off in the panel, so port :port is open. Turn it off, or turn it on to use it.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Webmail running though off in the panel": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail turned off on the server": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail update failed or overdue": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail was turned off on the server": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Webmail was turned off on the server, for example by a panel rollback. Turn it on again, or keep it off.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19986,8 +24242,27 @@
         ],
         "plural": false
     },
+    "Whether the server's address is on a blocklist is not known: the hourly check has no recent answer.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Which user can use which database. Give access from a database's or user's row menu, or with :action above.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "While mail is on, a site can send only as its account's login or as an address at one of the account's own site domains, and any other system user except root only as itself; mail with any other sender address is refused.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "While mail is on, your sites can send mail only as an address at one of your own site domains or as your account's login; mail with any other sender address is refused.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -20004,6 +24279,13 @@
         ],
         "plural": false
     },
+    "Why it waits": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Why the last scan was incomplete": {
         "panels": [
             "admin",
@@ -20012,6 +24294,12 @@
         "plural": false
     },
     "Window start hour (server time, :min–:max)": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "With a relay login or port 465, mail goes to the relay only when it shows a trusted certificate for the relay host name.": {
         "panels": [
             "admin"
         ],
@@ -20075,6 +24363,13 @@
         ],
         "plural": false
     },
+    "Wrong value": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Www alias": {
         "panels": [
             "admin",
@@ -20121,6 +24416,13 @@
         ],
         "plural": false
     },
+    "You have no sites yet. Mail can be turned on for the domain of a site.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "You opened the panel at :current, where browsers still warn. Use :address from now on; you will sign in again there.": {
         "panels": [
             "admin"
@@ -20146,6 +24448,19 @@
         ],
         "plural": false
     },
+    "Your account cannot send mail right now, so mail forwarded to addresses elsewhere waits on this server until it can.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your account cannot send mail right now, so no auto-reply goes out until it can.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Your account is protected by a password alone. With two-factor authentication, signing in also asks for a code from an authenticator app on your phone, so a stolen password is not enough.": {
         "panels": [
             "customer"
@@ -20154,6 +24469,13 @@
     },
     "Your account is suspended. Your sites and services are offline. Please contact your hosting provider.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your account may send :limit messages an hour. Further mail is refused until the count of the last hour falls below it, within the hour.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -20232,6 +24554,26 @@
     },
     "Your files are scanned regularly": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your full address": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your last mail change was not applied.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your last mail change was not applied: :error": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -20367,6 +24709,13 @@
     "Zones bound to network interfaces this server does not have could not be checked for lock-out.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "a mailbox reached its size limit.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -20640,6 +24989,12 @@
         ],
         "plural": false
     },
+    "fail2ban has no webmail jail yet, so failed webmail logins are not banned. The agent adds it at its next start or the next save of the mail settings.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "fail2ban restarted.": {
         "panels": [
             "admin",
@@ -20695,6 +25050,20 @@
         ],
         "plural": false
     },
+    "forwarder": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "forwarders": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "incl. cache": {
         "panels": [
             "admin"
@@ -20734,6 +25103,46 @@
         "plural": false
     },
     "lines :from–:to of newest": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "mail backup": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "mail backups": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "mail is not set up on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "mail is turned off on this server.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "mailbox": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "mailboxes": {
         "panels": [
             "admin",
             "customer"
@@ -21145,6 +25554,13 @@
         ],
         "plural": false
     },
+    "the account's mail folder is not in order. Ask the server's administrator.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "the backup folder on the server is not writable.": {
         "panels": [
             "admin",
@@ -21181,6 +25597,13 @@
         "plural": false
     },
     "the backup server refused the key. Add the public key to its :file.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the backup server's identity (host key) is not stored yet. Test the destination's connection, then try again.": {
         "panels": [
             "admin",
             "customer"
@@ -21334,6 +25757,13 @@
         ],
         "plural": false
     },
+    "the mailboxes are not set up on the server yet. Try again in a few minutes.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "the new database was not ready within :hours hours, so the copy never started.": {
         "panels": [
             "admin",
@@ -21356,6 +25786,13 @@
         "plural": false
     },
     "the original site or the copy, or one of their folders, was not found.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the password of this account's mail backups is missing.": {
         "panels": [
             "admin",
             "customer"
