@@ -94,6 +94,13 @@
         ],
         "plural": false
     },
+    "(this server)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "(to do)": {
         "panels": [
             "admin"
@@ -135,7 +142,20 @@
         ],
         "plural": false
     },
+    "1 to 5%": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "1 year": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "12 months": {
         "panels": [
             "admin",
             "customer"
@@ -156,6 +176,13 @@
         "plural": false
     },
     "1–256. Larger files are scanned in part (their start and end).": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "24 hours": {
         "panels": [
             "admin",
             "customer"
@@ -200,6 +227,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    ":account: :size in all, :errors of its requests failed": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -359,6 +392,34 @@
         "plural": false
     },
     ":apex or :sub or full name in :zone": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":change compared with the 12 months before": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":change compared with the 24 hours before": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":change compared with the 30 days before": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":change compared with the 7 days before": {
         "panels": [
             "admin",
             "customer"
@@ -992,6 +1053,20 @@
         ],
         "plural": false
     },
+    ":domain is answering with errors": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":domain of :account is answering with errors": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":done of :requested messages are being delivered again; :gone had left the queue and Postfix refused the others. Check that it is running, then try again.": {
         "panels": [
             "admin",
@@ -1214,6 +1289,55 @@
         ],
         "plural": false
     },
+    ":program did not start or was cut short": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":program failed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":program gave a result that cannot be used": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":program is not installed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":program needed too much memory": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":program reported a problem": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":program took too long": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     ":protocol certificate": {
         "panels": [
             "customer"
@@ -1275,6 +1399,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    ":site (:account): :size, :errors of its requests failed": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -1465,6 +1595,13 @@
         "plural": false
     },
     "A blocked address is blocked on every port, including the panel's.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A bot that presents itself as a browser is counted as a person.": {
         "panels": [
             "admin",
             "customer"
@@ -2558,6 +2695,12 @@
         ],
         "plural": false
     },
+    "All sites, last 24 hours": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "All users": {
         "panels": [
             "admin"
@@ -2733,6 +2876,13 @@
         ],
         "plural": false
     },
+    "An address is counted on a site only when it is among the 200 busiest there on a day, so the real number of sites can be higher.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "An address that is no mailbox and sends what it receives on to other addresses.": {
         "panels": [
             "customer"
@@ -2742,6 +2892,12 @@
     "An auto-reply needs a subject and a text.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "An automatic redirect from :from to :to waits for a trusted certificate.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -2829,6 +2985,12 @@
         ],
         "plural": false
     },
+    "And :count more.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Another MariaDB save, restart or analysis is still running. Try again when it has finished.": {
         "panels": [
             "admin",
@@ -2837,6 +2999,13 @@
         "plural": false
     },
     "Another change of the mail queue is under way. Try again when it has finished.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Another change to this account is running. Try again in a moment.": {
         "panels": [
             "admin",
             "customer"
@@ -3200,6 +3369,33 @@
         ],
         "plural": false
     },
+    "At last count :percent% of its requests failed with a server error. First seen failing at :time, server time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "At last count :percent% of its requests failed with a server error. First seen failing at :time, server time. The error log on the site's Logs tab says why; the Statistics tab shows how it went.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "At last count :percent% of its requests failed with a server error. First seen failing at :time, server time. The site's error log says why.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "At last count :percent% of its requests failed. First seen failing at :time, server time.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "At minute :minute of every :count hour in :month|At minute :minute of every :count hours in :month": {
         "panels": [
             "admin",
@@ -3454,6 +3650,13 @@
         ],
         "plural": false
     },
+    "Average requests per hour over the last 28 days, whatever period is chosen above.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Back up everything": {
         "panels": [
             "customer"
@@ -3641,6 +3844,19 @@
         ],
         "plural": false
     },
+    "Bandwidth": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Bandwidth by account and site, last 24 hours": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Banned IPs": {
         "panels": [
             "admin",
@@ -3722,6 +3938,26 @@
         ],
         "plural": false
     },
+    "Bots": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Bots across the server": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Bots are counted per day: this list covers today and yesterday.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Bounced": {
         "panels": [
             "admin",
@@ -3731,6 +3967,13 @@
     },
     "Browse folders": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Browser": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -3749,6 +3992,19 @@
         ],
         "plural": false
     },
+    "Browsers": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Browsers do not trust the others": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Browsers warn before they open this address, because nobody vouches for a self-signed certificate. Give the panel a hostname below to replace it with a trusted one.": {
         "panels": [
             "admin"
@@ -3758,6 +4014,19 @@
     "Browsers warn visitors until it is renewed": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Browsers warn visitors. The panel does not renew it: install a new one on the site's Certificate tab, or get one from :name there.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Browsers will not accept it directly.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -3821,6 +4090,27 @@
         ],
         "plural": false
     },
+    "Busiest addresses": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest addresses across the server": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Busiest addresses are not shown: visitor addresses are kept for 30 days.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Busiest mailboxes, last 24 hours": {
         "panels": [
             "admin",
@@ -3843,6 +4133,20 @@
         "plural": false
     },
     "By mailbox, last 30 days": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "By number of sites": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "By requests": {
         "panels": [
             "admin",
             "customer"
@@ -4039,6 +4343,12 @@
         ],
         "plural": false
     },
+    "Certificate installed": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Certificate issued": {
         "panels": [
             "customer"
@@ -4074,6 +4384,12 @@
     "Certificates ordered: :ordered. Not ordered: :left.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Chain (optional)": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -4496,6 +4812,13 @@
         "plural": false
     },
     "Choose on or off.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose one of the listed :feature settings.": {
         "panels": [
             "admin",
             "customer"
@@ -5924,6 +6247,13 @@
         ],
         "plural": false
     },
+    "Declared bots are left out.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Default": {
         "panels": [
             "admin",
@@ -6338,6 +6668,13 @@
     "Direct rules": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Direct, no referrer": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -7100,6 +7437,20 @@
         "plural": false
     },
     "Error": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Error alert": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Errors (5xx)": {
         "panels": [
             "admin",
             "customer"
@@ -9065,6 +9416,18 @@
         ],
         "plural": false
     },
+    "Install own certificate": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Install own certificate for :domain": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Install security fixes only": {
         "panels": [
             "admin",
@@ -9195,6 +9558,12 @@
         ],
         "plural": true
     },
+    "It does not cover :www.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "It has expired, was already used or was replaced by a newer one. Ask for a new message in your profile on the panel.": {
         "panels": [
             "admin",
@@ -9217,6 +9586,12 @@
     "It is shown only now: copy it to the mailbox owner before you close this.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "It is valid until :date.": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -9918,14 +10293,35 @@
         ],
         "plural": false
     },
+    "Loading the addresses…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Loading the backups…": {
         "panels": [
             "customer"
         ],
         "plural": false
     },
+    "Loading the details…": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Loading the folders…": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Loading the visitors…": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -11668,6 +12064,13 @@
         ],
         "plural": false
     },
+    "No address was seen on more than one site.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No addresses are banned in this jail.": {
         "panels": [
             "admin",
@@ -11739,6 +12142,19 @@
         ],
         "plural": false
     },
+    "No bandwidth recorded in the last 24 hours.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "No bots recorded on these days.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No bundles at the location yet.": {
         "panels": [
             "admin"
@@ -11804,6 +12220,13 @@
     },
     "No destinations yet": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "No details yet": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -12147,6 +12570,13 @@
         ],
         "plural": false
     },
+    "No site matches the search": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No site needs a new certificate now.": {
         "panels": [
             "admin"
@@ -12173,6 +12603,13 @@
         ],
         "plural": false
     },
+    "No traffic recorded yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No updates pending, no restart or reboot needed.": {
         "panels": [
             "admin"
@@ -12188,6 +12625,13 @@
     "No upgrades or rollbacks yet.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "No user agent": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -12289,6 +12733,12 @@
         ],
         "plural": false
     },
+    "Not certain: requests have not been counted lately.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Not checked": {
         "panels": [
             "admin"
@@ -12328,8 +12778,29 @@
         ],
         "plural": false
     },
+    "Not enough data yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Not every folder is shown here. Type the path of a missing one in the field above.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Not found (404)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Not found and refused (4xx)": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -12368,6 +12839,12 @@
             "customer"
         ],
         "plural": false
+    },
+    "Not known for :count site: its requests are not counted up to date.|Not known for :count sites: their requests are not counted up to date.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
     },
     "Not known right now.": {
         "panels": [
@@ -12575,6 +13052,13 @@
         ],
         "plural": false
     },
+    "Nothing recorded on these days.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Nothing sent yet": {
         "panels": [
             "admin"
@@ -12735,6 +13219,13 @@
         ],
         "plural": false
     },
+    "OK (2xx)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "OOM kills": {
         "panels": [
             "admin"
@@ -12745,6 +13236,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "Of all requests, last 24 hours": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -12765,6 +13262,18 @@
     "Off (lowering failed)": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Off, and make browsers forget": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Off, browsers are told to forget": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -12869,6 +13378,12 @@
         ],
         "plural": false
     },
+    "On, starts with the redirect": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "On.": {
         "panels": [
             "admin",
@@ -12879,6 +13394,12 @@
     "On: panel updates install nightly.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "On: while :from redirects to :to, browsers remember for a year that the site is :to only. Off: the site sends no such header of its own. Off, and make browsers forget: returning browsers drop what they remembered, also when your application sends the header itself. A :provider zone with its own :feature setting replaces all of this.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -12936,6 +13457,13 @@
         "plural": false
     },
     "One of its mail domains is the server's own hostname: remove that domain from the account.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "One of the certificates is not part of the chain of the site's certificate. Remove it.": {
         "panels": [
             "admin",
             "customer"
@@ -13243,6 +13771,13 @@
         ],
         "plural": false
     },
+    "Open the error log": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Open the folder :name": {
         "panels": [
             "customer"
@@ -13363,7 +13898,8 @@
     },
     "Order": {
         "panels": [
-            "admin"
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -13386,6 +13922,13 @@
         "plural": false
     },
     "Other accounts' process ports on this server (:ports)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Other bots": {
         "panels": [
             "admin",
             "customer"
@@ -13457,6 +14000,12 @@
         ],
         "plural": false
     },
+    "Over 5%": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Overview": {
         "panels": [
             "admin",
@@ -13492,6 +14041,18 @@
     "Overwrite the live sites and databases": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Own certificate": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Own certificate installed": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -13657,6 +14218,13 @@
         "plural": false
     },
     "Packets matched": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Page": {
         "panels": [
             "admin",
             "customer"
@@ -13891,6 +14459,13 @@
         ],
         "plural": false
     },
+    "People": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "People who chose it will see the server default.": {
         "panels": [
             "admin",
@@ -13899,6 +14474,13 @@
         "plural": false
     },
     "Per-site overrides on top of php.ini. Changes apply within 5 minutes.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Period": {
         "panels": [
             "admin",
             "customer"
@@ -14133,6 +14715,12 @@
     "Private": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Private key": {
+        "panels": [
+            "customer"
         ],
         "plural": false
     },
@@ -14615,6 +15203,13 @@
         ],
         "plural": false
     },
+    "Redirect (3xx)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Redirect :from → :to": {
         "panels": [
             "customer"
@@ -15011,7 +15606,55 @@
         ],
         "plural": false
     },
+    "Requests": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Requests a process serves before it is replaced. 0 = never.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Requests of all sites, last 30 days": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Requests on :day: :requests": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Requests on :weekday at :time: :requests": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Requests over time": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Requests per day": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Requests redirected from :from to :to are not counted.": {
         "panels": [
             "admin",
             "customer"
@@ -15107,6 +15750,13 @@
         "plural": false
     },
     "Respect existing headers": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Responses": {
         "panels": [
             "admin",
             "customer"
@@ -16753,6 +17403,13 @@
         ],
         "plural": false
     },
+    "Server error (5xx)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Server mail DNS records wrong": {
         "panels": [
             "admin",
@@ -17051,6 +17708,20 @@
         ],
         "plural": false
     },
+    "Shaded: an error alert was open.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Share of visitors": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Shipped rules": {
         "panels": [
             "admin",
@@ -17081,6 +17752,13 @@
     },
     "Show again": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Show as a table": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -17232,6 +17910,13 @@
         ],
         "plural": false
     },
+    "Site answering with errors": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Site copy": {
         "panels": [
             "admin",
@@ -17284,6 +17969,12 @@
         ],
         "plural": false
     },
+    "Sites answering with errors": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Sites go into a folder in the account's backups folder and databases into new databases. Nothing live is touched.": {
         "panels": [
             "admin"
@@ -17326,6 +18017,12 @@
         ],
         "plural": false
     },
+    "Sites with errors now": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Sites you create appear here, ready to be backed up.": {
         "panels": [
             "customer"
@@ -17333,6 +18030,13 @@
         "plural": false
     },
     "Sites, cron jobs and SSH sessions of customer accounts may connect out to anything except what is refused below. These rules do not apply to the server's own services, and the panel shows them without changing them.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Sites, last 24 hours": {
         "panels": [
             "admin",
             "customer"
@@ -17438,6 +18142,13 @@
     "Some domains are signed with the server's own key until the next mail change is applied.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Some requests of these days are missing.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -17599,6 +18310,13 @@
         "plural": false
     },
     "Statistics": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Statistics have not been collected yet.": {
         "panels": [
             "admin",
             "customer"
@@ -18050,6 +18768,13 @@
         "plural": false
     },
     "System updates": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Systems": {
         "panels": [
             "admin",
             "customer"
@@ -18642,9 +19367,30 @@
         ],
         "plural": false
     },
+    "The addresses are loaded.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The addresses are used to add :types records when a site is connected.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The addresses could not be loaded.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The addresses could not be read completely.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -18803,6 +19549,12 @@
         ],
         "plural": false
     },
+    "The certificate in :format form, beginning with :begin.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The certificate is valid until :date and renews automatically.": {
         "panels": [
             "admin",
@@ -18813,6 +19565,34 @@
     "The certificate request for :domain failed.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "The certificate was not installed: :reason": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The certificate you installed for :domain expires on :date": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The certificate you installed for :domain has expired": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The certificate, key and chain together are larger than :size.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -18848,6 +19628,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The chart begins once the first hours are counted in full.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19142,6 +19928,13 @@
         "plural": false
     },
     "The destination does not exist.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The details are loaded.": {
         "panels": [
             "admin",
             "customer"
@@ -19470,6 +20263,19 @@
         ],
         "plural": false
     },
+    "The hourly update has built no visitor details since :time, server time. Reason: :reason. If a site is the cause, the agent's log names it. Request counts, charts and error alerts are not affected.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The intermediate certificates from the issuer, if they are not already in the first field.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The item leaves this page. Check that the Recovery page makes bundles at a new location.": {
         "panels": [
             "admin"
@@ -19494,6 +20300,18 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The key that belongs to the certificate, without a passphrase. It is sent to the server and not kept by the panel: if the installation is refused, paste the key again.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "The larger the box, the more bandwidth. The colour is the share of server errors (5xx).": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -19617,6 +20435,12 @@
         ],
         "plural": false
     },
+    "The last request for a :name certificate failed: :reason": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "The last run did not finish.": {
         "panels": [
             "admin",
@@ -19625,6 +20449,13 @@
         "plural": false
     },
     "The last snapshot failed. Writes are refused until one succeeds: free some disk space.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The last update failed: :reason.": {
         "panels": [
             "admin",
             "customer"
@@ -19672,6 +20503,13 @@
         "plural": false
     },
     "The list shows the newest :max of the selected messages; the queue holds :total.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The lists could not be refreshed, so the one shown before is still here. You can try again in a minute.": {
         "panels": [
             "admin",
             "customer"
@@ -20096,6 +20934,12 @@
         ],
         "plural": false
     },
+    "The newest hours are added once an hour.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The order was refused: :reason": {
         "panels": [
             "admin"
@@ -20112,6 +20956,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The own certificates of these sites did not come back and have to be installed again: :sites": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -20223,6 +21073,13 @@
         "plural": false
     },
     "The panel could not see where mail for :domain goes now.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The panel does not renew it. Install a new one on the site's Certificate tab, or get one from :name there.": {
         "panels": [
             "admin",
             "customer"
@@ -20720,6 +21577,12 @@
         ],
         "plural": false
     },
+    "The requests of the chart, which has one point per hour, summed per day. The first and the last day can be incomplete.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "The restore is planned. It starts within a minute.": {
         "panels": [
             "admin"
@@ -20830,6 +21693,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The same sites as under Needs attention": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -20999,6 +21868,13 @@
         ],
         "plural": false
     },
+    "The server could not be reached and nothing was changed. Try again in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The server could not measure the PHP workers. Try again later.": {
         "panels": [
             "admin",
@@ -21042,6 +21918,13 @@
         "plural": false
     },
     "The server could not reach the repositories, or its daily update was skipped. Try Update now on the Mail page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server did not answer in time, so it is not known whether the certificate was installed. Look at this page again in a few minutes before you try again.": {
         "panels": [
             "admin",
             "customer"
@@ -21331,6 +22214,13 @@
         ],
         "plural": false
     },
+    "The site must be active to install a certificate.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site must be active to issue a certificate.": {
         "panels": [
             "admin",
@@ -21393,6 +22283,13 @@
         ],
         "plural": false
     },
+    "The site switches to the new settings once the server has applied them. Files in the old docroot are kept; its :file (PHP settings) is copied to the new docroot. Your own certificate does not cover :www: if you turn the www alias on, install one that covers it, or generate a :name certificate on the Certificates page.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site switches to the new version once the server has applied the change.": {
         "panels": [
             "admin",
@@ -21406,6 +22303,12 @@
             "customer"
         ],
         "plural": false
+    },
+    "The site with the least bandwidth is not drawn.|The :count sites with the least bandwidth are not drawn.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
     },
     "The site's .user.ini is deleted, including lines this form does not show.": {
         "panels": [
@@ -21457,6 +22360,12 @@
         "panels": [
             "admin",
             "customer"
+        ],
+        "plural": false
+    },
+    "The smallest boxes are drawn larger than their share. Among many sites a small one with errors can still be hard to see: the table of all sites below lists every one and marks those that fail now.": {
+        "panels": [
+            "admin"
         ],
         "plural": false
     },
@@ -21608,6 +22517,13 @@
         ],
         "plural": false
     },
+    "There are more than :count certificates. Paste only the site's certificate and its chain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "There are no accounts yet. Sites are connected to Cloudflare per account.": {
         "panels": [
             "admin"
@@ -21695,6 +22611,13 @@
         ],
         "plural": false
     },
+    "These lists cover today and yesterday and are brought up to date once an hour. Declared bots are left out.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "These mailboxes would forward to each other in a circle: :mailboxes.": {
         "panels": [
             "admin",
@@ -21770,6 +22693,34 @@
     "These sites, databases and mail have not been restored: :items.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "These tables cover the last 365 days.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "These tables cover today and the 29 days before.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "These tables cover today and the six days before.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "These tables cover today and yesterday.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -21977,6 +22928,27 @@
         ],
         "plural": false
     },
+    "This certificate does not cover the site's domain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This certificate has expired.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This certificate is not valid yet.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This database is not locked.": {
         "panels": [
             "admin",
@@ -22130,6 +23102,13 @@
         ],
         "plural": false
     },
+    "This is a certificate of an issuer, not of a site. Paste the site's own certificate here and the issuer's as the chain.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This is a private key. Paste the public key (the :file file).": {
         "panels": [
             "admin",
@@ -22140,6 +23119,12 @@
     "This is already your account email address; there is nothing to confirm.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This is expected for a :name certificate. Otherwise the chain is missing or the issuer is private.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -22158,6 +23143,13 @@
         ],
         "plural": false
     },
+    "This is not a complete certificate in :format format. Paste the whole text, with its first and last lines.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This is not a message of the mail queue.": {
         "panels": [
             "admin",
@@ -22166,6 +23158,13 @@
         "plural": false
     },
     "This is not a valid public key.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This is not one complete private key in :format format. Paste the whole text, with its first and last lines.": {
         "panels": [
             "admin",
             "customer"
@@ -22227,6 +23226,13 @@
         ],
         "plural": false
     },
+    "This kind of private key is not supported. Use :rsa with 2048 to 4096 bits, or :ecdsa with the curve :curves.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This language is not installed.": {
         "panels": [
             "admin",
@@ -22235,6 +23241,27 @@
         "plural": false
     },
     "This link no longer works": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This list covers the last 365 days.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This list covers today and the 29 days before.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This list covers today and the six days before.": {
         "panels": [
             "admin",
             "customer"
@@ -22330,6 +23357,20 @@
         "plural": false
     },
     "This port is already open to everyone, so this rule changes nothing while that rule exists.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This private key does not belong to the certificate.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This private key is protected with a passphrase. Remove the passphrase and paste the key again.": {
         "panels": [
             "admin",
             "customer"
@@ -22552,6 +23593,19 @@
         ],
         "plural": false
     },
+    "This site is answering with errors": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This site uses your own certificate, which is not renewed automatically. Install a new one before it expires, or use Generate below to switch to a free :name certificate.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "This site was copied on :date from a site that no longer exists.": {
         "panels": [
             "customer"
@@ -22747,6 +23801,13 @@
         ],
         "plural": false
     },
+    "To zoom with the mouse wheel, hold Ctrl.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Together with the other enabled custom rules: :error": {
         "panels": [
             "admin",
@@ -22785,6 +23846,12 @@
             "customer"
         ],
         "plural": true
+    },
+    "Too many attempts to install a certificate, try again in a minute.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
     },
     "Too many certificate requests, try again in a minute.": {
         "panels": [
@@ -22846,6 +23913,13 @@
         ],
         "plural": false
     },
+    "Top pages": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Top source IPs": {
         "panels": [
             "admin"
@@ -22853,6 +23927,24 @@
         "plural": false
     },
     "Total CPU time over the range; the line shows when it was used.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Traffic": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Traffic of each account, last 24 hours": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
+    "Traffic: :domain": {
         "panels": [
             "admin"
         ],
@@ -22916,6 +24008,7 @@
     },
     "Try again": {
         "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -23296,6 +24389,12 @@
         ],
         "plural": false
     },
+    "Under 1% errors": {
+        "panels": [
+            "admin"
+        ],
+        "plural": false
+    },
     "Under attack": {
         "panels": [
             "admin",
@@ -23477,6 +24576,13 @@
         "plural": false
     },
     "Updated": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Updated :ago": {
         "panels": [
             "admin",
             "customer"
@@ -23922,9 +25028,50 @@
         ],
         "plural": false
     },
+    "Visitor details are not being updated": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Visitor details not updated": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Visitors": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Visitors per day, summed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Visitors today and yesterday": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Visitors who return keep the old copy of a changed file for up to this long, unless its name or address changes.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Visitors whose browsers remember this site as :protocol only will see an error, unless the site is behind a proxy that presents its own certificate.": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -24224,6 +25371,13 @@
         ],
         "plural": false
     },
+    "When the traffic comes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Where the bundles are stored. Choose a location on another server or service, not on this one.": {
         "panels": [
             "admin"
@@ -24236,6 +25390,13 @@
         ],
         "plural": false
     },
+    "Where visitors come from": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Whether services or the server need a restart could not be determined.": {
         "panels": [
             "admin"
@@ -24245,6 +25406,13 @@
     "Whether the server's address is on a blocklist is not known: the hourly check has no recent answer.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Which sites fail now is not certain: requests have not been counted lately.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -24384,6 +25552,13 @@
         ],
         "plural": false
     },
+    "Yes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "You are signed out of the admin panel and signed in to this user's panel as the user. To come back, sign out there and sign in as an admin again.": {
         "panels": [
             "admin"
@@ -24409,6 +25584,13 @@
             "customer"
         ],
         "plural": true
+    },
+    "You can try again in a minute.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
     },
     "You have a key. Turn SFTP/SSH password login off so only your keys work.": {
         "panels": [
@@ -24591,6 +25773,19 @@
         ],
         "plural": false
     },
+    "Your own certificate does not cover :www. Install one that covers it, or generate a :name certificate on the Certificates page. Until then, visitors to :www see a certificate warning.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Your own certificate is replaced once the new one is issued.": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "Your own filter and log files.": {
         "panels": [
             "admin",
@@ -24709,6 +25904,13 @@
     "Zones bound to network interfaces this server does not have could not be checked for lock-out.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "a file of the statistics could not be read or written": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -24983,7 +26185,19 @@
         ],
         "plural": false
     },
+    "expired :date": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "expires :date": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "expires :date · not trusted by browsers": {
         "panels": [
             "customer"
         ],
@@ -25025,6 +26239,13 @@
     },
     "failed": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "failing now, :percent%": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -25216,6 +26437,13 @@
         ],
         "plural": false
     },
+    "not known whether it fails now": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "not measured yet": {
         "panels": [
             "customer"
@@ -25229,7 +26457,27 @@
         ],
         "plural": false
     },
+    "not trusted by browsers": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
     "not usable: the pack failed validation": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "of all requests": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "one day of a site needed more updates than the limit allows": {
         "panels": [
             "admin",
             "customer"
@@ -25443,6 +26691,13 @@
         ],
         "plural": false
     },
+    "saved data was missing or had changed": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "saving…": {
         "panels": [
             "admin",
@@ -25618,6 +26873,13 @@
         "plural": false
     },
     "the bucket was not found. Check its name and the endpoint.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "the cause is unknown": {
         "panels": [
             "admin",
             "customer"
@@ -25855,6 +27117,13 @@
         ],
         "plural": false
     },
+    "too little disk space is free": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "unknown": {
         "panels": [
             "admin"
@@ -25868,6 +27137,12 @@
         "plural": false
     },
     "until :date": {
+        "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "until :date · not trusted by browsers": {
         "panels": [
             "customer"
         ],
