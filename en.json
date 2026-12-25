@@ -1120,6 +1120,20 @@
         ],
         "plural": false
     },
+    ":errors of :requests request failed, :bots of them from bots.|:errors of :requests requests failed, :bots of them from bots.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
+    ":errors of :requests request failed.|:errors of :requests requests failed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     ":feature max age": {
         "panels": [
             "admin",
@@ -1135,6 +1149,20 @@
         "plural": false
     },
     ":flags (not critical)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":from to :to": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":from to :to of :total": {
         "panels": [
             "admin",
             "customer"
@@ -1231,6 +1259,13 @@
         "plural": true
     },
     ":location at :host": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":log, may belong to another site of this account": {
         "panels": [
             "admin",
             "customer"
@@ -1371,6 +1406,13 @@
         "plural": false
     },
     ":running of :total services running": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    ":server error log": {
         "panels": [
             "admin",
             "customer"
@@ -1548,6 +1590,34 @@
     },
     ":version · updating…": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "A .htaccess file holds a rule the web server does not accept.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A PHP process ended in the middle of its work.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A PHP script needed more memory than it may use.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "A PHP script ran longer than it may.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -2111,6 +2181,13 @@
         ],
         "plural": false
     },
+    "Access log": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Account": {
         "panels": [
             "admin",
@@ -2608,6 +2685,13 @@
         ],
         "plural": false
     },
+    "All PHP processes were busy, so requests had to wait.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "All accounts": {
         "panels": [
             "admin",
@@ -3019,6 +3103,13 @@
         ],
         "plural": false
     },
+    "Another error.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Another job of this account is running": {
         "panels": [
             "customer"
@@ -3070,6 +3161,13 @@
     "Any status": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Any time": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -4302,6 +4400,13 @@
         ],
         "plural": false
     },
+    "Cause": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Ceilings for what a customer may set on a site.": {
         "panels": [
             "admin"
@@ -4900,6 +5005,13 @@
         "plural": false
     },
     "Clears the lockout after too many failed sign-ins. Takes an email, an admin login name or a hosting username.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Click a step to see its server errors.": {
         "panels": [
             "admin",
             "customer"
@@ -5574,6 +5686,13 @@
         "plural": false
     },
     "Could not tell whether the rebuild is still running. Try again in a moment.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Counted in the newest part of the access log only.": {
         "panels": [
             "admin",
             "customer"
@@ -8202,6 +8321,13 @@
         ],
         "plural": false
     },
+    "Failing paths": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Family": {
         "panels": [
             "admin"
@@ -8216,6 +8342,13 @@
         "plural": false
     },
     "File": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "File :size": {
         "panels": [
             "admin",
             "customer"
@@ -8675,6 +8808,13 @@
         ],
         "plural": false
     },
+    "From :from to :to, server time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "From :min to :max MB.": {
         "panels": [
             "admin"
@@ -8726,6 +8866,13 @@
         "plural": false
     },
     "From the newest backups.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "From: :time": {
         "panels": [
             "admin",
             "customer"
@@ -8957,6 +9104,13 @@
     "Hide": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Hide details": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -9916,6 +10070,20 @@
         ],
         "plural": false
     },
+    "Last 15 minutes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Last 24 hours": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Last :ago": {
         "panels": [
             "customer"
@@ -9980,6 +10148,13 @@
     "Last good bundle": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Last hour": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -10315,6 +10490,13 @@
     },
     "Loading the folders…": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Loading the server errors…": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -11547,6 +11729,13 @@
         ],
         "plural": false
     },
+    "Most often: :cause": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Most recent": {
         "panels": [
             "customer"
@@ -12174,6 +12363,13 @@
         ],
         "plural": false
     },
+    "No cause was found in the part of the error logs that could be read.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No check has succeeded yet.": {
         "panels": [
             "admin"
@@ -12277,6 +12473,13 @@
         "plural": false
     },
     "No limit": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No lines match.": {
         "panels": [
             "admin",
             "customer"
@@ -12439,6 +12642,13 @@
         ],
         "plural": false
     },
+    "No requests from this time were found in the access log.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "No result after a minute. Check that :unit is running.": {
         "panels": [
             "admin"
@@ -12524,6 +12734,20 @@
         "plural": false
     },
     "No server IP is set, so no records were added.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No server errors in this time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "No server errors were found, but not all of this time could be checked.": {
         "panels": [
             "admin",
             "customer"
@@ -12667,6 +12891,13 @@
         "plural": false
     },
     "Not active": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Not all of the logs could be read, so the count can be too low.": {
         "panels": [
             "admin",
             "customer"
@@ -13771,13 +14002,6 @@
         ],
         "plural": false
     },
-    "Open the error log": {
-        "panels": [
-            "admin",
-            "customer"
-        ],
-        "plural": false
-    },
     "Open the folder :name": {
         "panels": [
             "customer"
@@ -13840,6 +14064,12 @@
     "Opened: :ports.": {
         "panels": [
             "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Opens as the database user :user": {
+        "panels": [
             "customer"
         ],
         "plural": false
@@ -14107,8 +14337,22 @@
         ],
         "plural": false
     },
+    "PHP error log": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "PHP extensions changed": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "PHP gave no answer, or not in time. Look at the PHP-FPM log and at the time limits.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -14187,6 +14431,13 @@
     },
     "PHP, FTP and cron logs are account-wide. See the :link.": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "PHP-FPM log": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -14362,6 +14613,13 @@
         ],
         "plural": false
     },
+    "Part of this time is in an older file, so a figure can be larger than the number of lines its link shows. The same in the older file:": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Password": {
         "panels": [
             "admin",
@@ -14421,7 +14679,21 @@
         ],
         "plural": false
     },
+    "Path (exact)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Path allowlisted.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Path: :path": {
         "panels": [
             "admin",
             "customer"
@@ -14508,6 +14780,20 @@
         "plural": false
     },
     "Pick a log to see its newest lines.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Pick a log.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Picked on the chart": {
         "panels": [
             "admin",
             "customer"
@@ -17147,6 +17433,13 @@
         ],
         "plural": false
     },
+    "See what is failing": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "See what still needs a restart": {
         "panels": [
             "admin",
@@ -17404,6 +17697,13 @@
         "plural": false
     },
     "Server error (5xx)": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Server errors": {
         "panels": [
             "admin",
             "customer"
@@ -17776,6 +18076,20 @@
         ],
         "plural": false
     },
+    "Show details": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Show in the log": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Show on dashboard": {
         "panels": [
             "admin"
@@ -17880,6 +18194,20 @@
     "Simultaneous MariaDB connections per database user of this account. Applies on save to all its database users.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Since :time": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Since it was first seen failing": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -18145,6 +18473,13 @@
         ],
         "plural": false
     },
+    "Some of it could not be read or counted, so the figures can be too low.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Some requests of these days are missing.": {
         "panels": [
             "admin",
@@ -18330,7 +18665,21 @@
         ],
         "plural": false
     },
+    "Status codes": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Status:": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Status: :status": {
         "panels": [
             "admin",
             "customer"
@@ -19157,6 +19506,13 @@
         ],
         "plural": false
     },
+    "The access log holds no requests from this time or before it.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The account :account on the hosting panel at :panel asked to send its notifications to this address.": {
         "panels": [
             "admin",
@@ -19294,6 +19650,13 @@
         "plural": false
     },
     "The account is suspended for abuse; send \"reason\": \"abuse\" to lift that.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The account is suspended, so its sites answer every request with the code 503. That is intended and no fault of the site.": {
         "panels": [
             "admin",
             "customer"
@@ -20002,6 +20365,20 @@
         ],
         "plural": false
     },
+    "The end must be later than the start.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The error logs name no cause for this time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The failed accounts are queued for another try.": {
         "panels": [
             "admin"
@@ -20603,6 +20980,20 @@
         "plural": false
     },
     "The login cannot contain spaces or any of :chars": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The logs of this account are being read for another request. The errors appear here when it is done.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The logs reach back only to :time, server time.": {
         "panels": [
             "admin",
             "customer"
@@ -21347,6 +21738,13 @@
         ],
         "plural": false
     },
+    "The path must begin with :slash.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The php.ini is already being reset.": {
         "panels": [
             "admin",
@@ -21938,6 +22336,20 @@
         ],
         "plural": false
     },
+    "The server errors are loaded.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The server errors could not be loaded.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The server gave no answer about it for too long, so the panel stopped waiting for it.": {
         "panels": [
             "admin",
@@ -22304,6 +22716,13 @@
         ],
         "plural": false
     },
+    "The site was too busy or closed for maintenance. Look at the limits of the account and of PHP.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "The site with the least bandwidth is not drawn.|The :count sites with the least bandwidth are not drawn.": {
         "panels": [
             "admin"
@@ -22311,6 +22730,20 @@
         "plural": true
     },
     "The site's .user.ini is deleted, including lines this form does not show.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The site's PHP code stopped with an error.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The site's code failed. The PHP error log usually says where.": {
         "panels": [
             "admin",
             "customer"
@@ -22450,6 +22883,20 @@
         "plural": false
     },
     "The value for :key is not allowed.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The web server could not reach PHP or the application.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "The web server waited too long for an answer from PHP or the application.": {
         "panels": [
             "admin",
             "customer"
@@ -23088,6 +23535,13 @@
         ],
         "plural": false
     },
+    "This host name is used by a customer site. Give the panel a name of its own.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This hostname is used by a customer site.": {
         "panels": [
             "admin",
@@ -23282,6 +23736,13 @@
         ],
         "plural": false
     },
+    "This log is empty.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This log is not yours.": {
         "panels": [
             "admin",
@@ -23297,6 +23758,13 @@
         "plural": false
     },
     "This message is no longer in the queue.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This name is part of a domain that another account has on this server. Ask the administrator to add the site.": {
         "panels": [
             "admin",
             "customer"
@@ -23325,6 +23793,13 @@
     "This panel is unreachable for a few seconds. The configuration is tested first; a broken one is not restarted.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "This path is not valid.": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -23625,6 +24100,13 @@
         ],
         "plural": false
     },
+    "This status is not valid.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "This stops DNS for the domain.": {
         "panels": [
             "admin",
@@ -23633,6 +24115,20 @@
         "plural": false
     },
     "This takes a minute or two. The page reloads when it is done.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This time is not valid.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "This time range is not valid.": {
         "panels": [
             "admin",
             "customer"
@@ -23808,6 +24304,13 @@
         ],
         "plural": false
     },
+    "To: :time": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Together with the other enabled custom rules: :error": {
         "panels": [
             "admin",
@@ -23846,6 +24349,13 @@
             "customer"
         ],
         "plural": true
+    },
+    "Too large to be read whole, so only the newest part was: :logs.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
     },
     "Too many attempts to install a certificate, try again in a minute.": {
         "panels": [
@@ -24486,6 +24996,13 @@
     "Unsuspend": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Until :time": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -25330,6 +25847,13 @@
     "What calls with it, e.g. :example. Shown in the call log.": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "What the error logs say": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -26677,6 +27201,13 @@
         ],
         "plural": false
     },
+    "result cut to the newest :count line|result cut to the newest :count lines": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": true
+    },
     "root cron": {
         "panels": [
             "admin",
@@ -26705,6 +27236,20 @@
         ],
         "plural": false
     },
+    "search covered the first :count MB": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "search covered the last :count MB": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "seconds": {
         "panels": [
             "admin",
@@ -26721,6 +27266,13 @@
     "server addresses": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "server time": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -27151,6 +27703,13 @@
     "update (no advisory data from this repository)": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "updated :time": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
