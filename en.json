@@ -961,6 +961,12 @@
         ],
         "plural": true
     },
+    ":count site has its error alerts paused.|:count sites have their error alerts paused.": {
+        "panels": [
+            "admin"
+        ],
+        "plural": true
+    },
     ":count site|:count sites": {
         "panels": [
             "admin"
@@ -4512,6 +4518,13 @@
         ],
         "plural": false
     },
+    "Change": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Change PHP version": {
         "panels": [
             "admin",
@@ -4833,6 +4846,13 @@
         "plural": false
     },
     "Choose a stock or a custom jail.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Choose a time between :minutes minutes and :days days from now.": {
         "panels": [
             "admin",
             "customer"
@@ -7569,6 +7589,13 @@
         ],
         "plural": false
     },
+    "Error alerts for this site are paused until :time, server time.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Errors (5xx)": {
         "panels": [
             "admin",
@@ -9212,6 +9239,13 @@
         "plural": false
     },
     "Hour": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "How long": {
         "panels": [
             "admin",
             "customer"
@@ -14706,8 +14740,64 @@
         ],
         "plural": false
     },
+    "Pause": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Pause error alerts": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Paused": {
         "panels": [
+            "customer"
+        ],
+        "plural": false
+    },
+    "Paused by :name.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Paused by the server's administrator.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Paused by you.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Paused by your account.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Paused until": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
+    "Paused until :time, server time.": {
+        "panels": [
+            "admin",
             "customer"
         ],
         "plural": false
@@ -16527,6 +16617,13 @@
     "Result": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "Resume now": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
@@ -25006,6 +25103,13 @@
         ],
         "plural": false
     },
+    "Until a date and time": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "Until its turn comes, an account's sites cannot send mail.": {
         "panels": [
             "admin",
@@ -25959,6 +26063,13 @@
         ],
         "plural": false
     },
+    "While paused, nobody is told that this site answers with errors, and it is not listed as failing. The statistics go on.": {
+        "panels": [
+            "admin",
+            "customer"
+        ],
+        "plural": false
+    },
     "While the panel has a self-signed certificate, a customer who opens a link sees the same browser warning as when opening the panel.": {
         "panels": [
             "admin"
@@ -26484,6 +26595,13 @@
     "admin": {
         "panels": [
             "admin"
+        ],
+        "plural": false
+    },
+    "alerts paused until :time": {
+        "panels": [
+            "admin",
+            "customer"
         ],
         "plural": false
     },
