@@ -4326,5 +4326,22 @@
     "search covered the first :count MB": "пошук охопив перші :count МБ",
     "search covered the last :count MB": "пошук охопив останні :count МБ",
     "server time": "час сервера",
-    "updated :time": "оновлено :time"
+    "updated :time": "оновлено :time",
+    ":count site has its error alerts paused.|:count sites have their error alerts paused.": ":count сайт із призупиненими сповіщеннями про помилки.|:count сайти з призупиненими сповіщеннями про помилки.|:count сайтів із призупиненими сповіщеннями про помилки.",
+    "Change": "Змінити",
+    "Choose a time between :minutes minutes and :days days from now.": "Оберіть час не раніше ніж за :minutes хв і не пізніше ніж за :days дн.",
+    "Error alerts for this site are paused until :time, server time.": "Сповіщення про помилки цього сайту призупинено до :time за часом сервера.",
+    "How long": "На який термін",
+    "Pause": "Призупинити",
+    "Pause error alerts": "Призупинити сповіщення про помилки",
+    "Paused by :name.": "Хто призупинив: :name.",
+    "Paused by the server's administrator.": "Призупинено адміністратором сервера.",
+    "Paused by you.": "Призупинено вами.",
+    "Paused by your account.": "Призупинено з вашого акаунта.",
+    "Paused until": "Призупинено до",
+    "Paused until :time, server time.": "Призупинено до :time за часом сервера.",
+    "Resume now": "Відновити зараз",
+    "Until a date and time": "До дати й часу",
+    "While paused, nobody is told that this site answers with errors, and it is not listed as failing. The statistics go on.": "Поки сповіщення призупинено, нікому не повідомляється, що цей сайт відповідає помилками, і його немає серед тих, що збоять. Статистика збирається далі.",
+    "alerts paused until :time": "сповіщення призупинено до :time"
 }
