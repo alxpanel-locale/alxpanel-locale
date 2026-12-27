@@ -4326,5 +4326,22 @@
     "search covered the first :count MB": "поиск охватил первые :count МБ",
     "search covered the last :count MB": "поиск охватил последние :count МБ",
     "server time": "время сервера",
-    "updated :time": "обновлено :time"
+    "updated :time": "обновлено :time",
+    ":count site has its error alerts paused.|:count sites have their error alerts paused.": ":count сайт с приостановленными уведомлениями об ошибках.|:count сайта с приостановленными уведомлениями об ошибках.|:count сайтов с приостановленными уведомлениями об ошибках.",
+    "Change": "Изменить",
+    "Choose a time between :minutes minutes and :days days from now.": "Выберите время не раньше чем через :minutes мин и не позже чем через :days дн.",
+    "Error alerts for this site are paused until :time, server time.": "Уведомления об ошибках этого сайта приостановлены до :time по времени сервера.",
+    "How long": "На какой срок",
+    "Pause": "Приостановить",
+    "Pause error alerts": "Приостановить уведомления об ошибках",
+    "Paused by :name.": "Кто приостановил: :name.",
+    "Paused by the server's administrator.": "Приостановлено администратором сервера.",
+    "Paused by you.": "Приостановлено вами.",
+    "Paused by your account.": "Приостановлено из вашего аккаунта.",
+    "Paused until": "Приостановлено до",
+    "Paused until :time, server time.": "Приостановлено до :time по времени сервера.",
+    "Resume now": "Возобновить сейчас",
+    "Until a date and time": "До даты и времени",
+    "While paused, nobody is told that this site answers with errors, and it is not listed as failing. The statistics go on.": "Пока уведомления приостановлены, никому не сообщается, что этот сайт отвечает ошибками, и он не числится среди сбоящих. Статистика продолжает собираться.",
+    "alerts paused until :time": "уведомления приостановлены до :time"
 }
